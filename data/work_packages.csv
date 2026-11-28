@@ -1,0 +1,1621 @@
+package_id,project_id,trade,scope,complexity,repetition,access,labour_hours,material_qty
+W0001,P001,Drywall,667,3,11,Clear,273.99,1379.1
+W0002,P001,Drywall,605,4,10,Occupied,449.15,1378.31
+W0003,P001,Drywall,677,3,5,Clear,352.3,1561.49
+W0004,P001,Floor tiling,791,3,6,Restricted,664.66,861.29
+W0005,P001,Floor tiling,224,5,10,Clear,182.98,252.18
+W0006,P001,Floor tiling,552,1,12,Restricted,350.59,588.08
+W0007,P001,Firestopping,764,2,6,Restricted,267.07,333.05
+W0008,P001,Firestopping,75,5,9,Restricted,32.81,33.19
+W0009,P001,Firestopping,824,1,6,Occupied,282.52,340.24
+W0010,P002,Drywall,497,4,12,Restricted,362.15,1112.69
+W0011,P002,Drywall,392,5,11,Restricted,295.5,962.48
+W0012,P002,Drywall,556,1,10,Clear,234.52,1174.1
+W0013,P002,Floor tiling,672,4,6,Occupied,704.81,785.98
+W0014,P002,Floor tiling,450,3,1,Clear,437.82,478.83
+W0015,P002,Floor tiling,570,3,11,Restricted,444.58,652.78
+W0016,P002,Firestopping,498,3,2,Restricted,212.44,214.76
+W0017,P002,Firestopping,321,3,12,Clear,101.03,129.21
+W0018,P002,Firestopping,68,2,10,Clear,21.01,28.46
+W0019,P003,Drywall,576,3,10,Occupied,368.78,1360.17
+W0020,P003,Drywall,578,2,3,Restricted,322.77,1204.37
+W0021,P003,Drywall,58,4,6,Occupied,46.18,140.31
+W0022,P003,Floor tiling,170,3,9,Restricted,141.35,189.62
+W0023,P003,Floor tiling,401,4,8,Restricted,352.73,439.84
+W0024,P003,Floor tiling,333,2,12,Restricted,232.69,363.27
+W0025,P003,Firestopping,776,4,12,Clear,302.13,325.01
+W0026,P003,Firestopping,671,4,4,Clear,245.67,304.39
+W0027,P003,Firestopping,118,4,3,Occupied,62.44,55.3
+W0028,P004,Drywall,55,4,6,Occupied,40.99,130.33
+W0029,P004,Drywall,153,3,2,Restricted,81.45,347.48
+W0030,P004,Drywall,678,1,3,Restricted,359.58,1477.77
+W0031,P004,Floor tiling,589,1,3,Restricted,379.56,611.48
+W0032,P004,Floor tiling,842,3,6,Restricted,700.87,947.72
+W0033,P004,Floor tiling,162,5,6,Restricted,167.3,200.42
+W0034,P004,Firestopping,263,3,9,Restricted,94.69,110.19
+W0035,P004,Firestopping,479,3,10,Clear,135.03,200.42
+W0036,P004,Firestopping,729,3,4,Clear,259.01,312.98
+W0037,P005,Drywall,153,2,2,Restricted,86.23,364.29
+W0038,P005,Drywall,585,5,10,Clear,328.97,1275.86
+W0039,P005,Drywall,127,2,1,Clear,84.73,261.72
+W0040,P005,Floor tiling,489,3,10,Occupied,473.97,580.83
+W0041,P005,Floor tiling,297,4,7,Occupied,294.35,362.0
+W0042,P005,Floor tiling,247,3,1,Clear,178.83,275.4
+W0043,P005,Firestopping,392,1,9,Occupied,132.16,170.27
+W0044,P005,Firestopping,762,3,4,Clear,242.23,341.42
+W0045,P005,Firestopping,666,5,2,Occupied,358.89,309.99
+W0046,P006,Drywall,65,1,1,Occupied,41.23,140.9
+W0047,P006,Drywall,337,3,9,Occupied,253.87,748.84
+W0048,P006,Drywall,849,4,4,Occupied,668.37,1995.16
+W0049,P006,Floor tiling,797,1,3,Clear,536.64,862.97
+W0050,P006,Floor tiling,826,1,4,Restricted,562.15,846.32
+W0051,P006,Floor tiling,378,1,11,Occupied,328.73,396.3
+W0052,P006,Firestopping,709,1,6,Clear,213.8,281.16
+W0053,P006,Firestopping,829,2,2,Restricted,328.68,376.43
+W0054,P006,Firestopping,462,2,12,Occupied,173.11,205.19
+W0055,P007,Drywall,554,4,2,Occupied,561.52,1492.2
+W0056,P007,Drywall,379,1,12,Occupied,174.05,813.91
+W0057,P007,Drywall,692,5,1,Restricted,518.2,1658.91
+W0058,P007,Floor tiling,128,3,3,Restricted,96.16,142.09
+W0059,P007,Floor tiling,470,1,5,Occupied,361.09,483.28
+W0060,P007,Floor tiling,385,2,6,Restricted,251.74,406.63
+W0061,P007,Firestopping,240,5,10,Occupied,106.08,111.14
+W0062,P007,Firestopping,125,2,2,Clear,35.94,51.4
+W0063,P007,Firestopping,708,5,12,Restricted,310.4,323.06
+W0064,P008,Drywall,478,1,9,Clear,196.29,971.75
+W0065,P008,Drywall,388,3,7,Occupied,242.67,911.9
+W0066,P008,Drywall,838,3,9,Occupied,476.02,1966.4
+W0067,P008,Floor tiling,439,1,11,Clear,302.92,495.64
+W0068,P008,Floor tiling,809,3,4,Clear,517.85,944.32
+W0069,P008,Floor tiling,126,1,5,Occupied,79.99,146.2
+W0070,P008,Firestopping,689,5,3,Occupied,331.11,342.91
+W0071,P008,Firestopping,549,4,8,Occupied,249.67,249.87
+W0072,P008,Firestopping,302,3,12,Occupied,89.47,134.41
+W0073,P009,Drywall,558,1,2,Restricted,364.69,1293.59
+W0074,P009,Drywall,427,2,5,Restricted,267.52,936.33
+W0075,P009,Drywall,337,1,9,Clear,196.36,721.1
+W0076,P009,Floor tiling,280,5,6,Occupied,388.55,370.06
+W0077,P009,Floor tiling,306,3,8,Clear,257.13,339.56
+W0078,P009,Floor tiling,692,1,4,Clear,462.7,753.96
+W0079,P009,Firestopping,635,3,11,Occupied,337.88,295.45
+W0080,P009,Firestopping,147,4,9,Restricted,64.58,65.74
+W0081,P009,Firestopping,108,5,12,Clear,56.13,49.71
+W0082,P010,Drywall,795,5,2,Clear,495.27,1857.72
+W0083,P010,Drywall,462,4,3,Clear,332.47,1117.94
+W0084,P010,Drywall,425,3,9,Restricted,269.32,975.47
+W0085,P010,Floor tiling,459,3,3,Restricted,401.87,535.89
+W0086,P010,Floor tiling,677,1,9,Clear,466.71,739.75
+W0087,P010,Floor tiling,787,4,3,Occupied,1041.63,993.43
+W0088,P010,Firestopping,702,4,8,Clear,249.79,304.6
+W0089,P010,Firestopping,293,1,12,Clear,95.52,113.23
+W0090,P010,Firestopping,638,2,2,Occupied,260.17,270.1
+W0091,P011,Drywall,672,1,5,Restricted,417.72,1497.01
+W0092,P011,Drywall,840,3,2,Clear,525.58,1682.84
+W0093,P011,Drywall,729,3,8,Clear,433.84,1695.28
+W0094,P011,Floor tiling,596,4,10,Restricted,566.84,669.46
+W0095,P011,Floor tiling,279,1,4,Restricted,233.45,283.38
+W0096,P011,Floor tiling,784,2,12,Clear,555.27,863.69
+W0097,P011,Firestopping,753,1,2,Restricted,270.76,316.01
+W0098,P011,Firestopping,850,4,2,Occupied,522.31,396.35
+W0099,P011,Firestopping,767,3,2,Occupied,413.56,338.95
+W0100,P012,Drywall,777,1,1,Clear,517.09,1480.65
+W0101,P012,Drywall,834,5,12,Clear,474.61,1860.86
+W0102,P012,Drywall,582,5,12,Occupied,559.93,1480.03
+W0103,P012,Floor tiling,704,5,6,Clear,674.8,868.56
+W0104,P012,Floor tiling,484,4,2,Occupied,610.02,565.62
+W0105,P012,Floor tiling,83,1,1,Clear,77.58,94.33
+W0106,P012,Firestopping,647,4,7,Clear,250.81,288.71
+W0107,P012,Firestopping,217,5,6,Occupied,144.57,99.42
+W0108,P012,Firestopping,664,1,5,Occupied,267.27,290.27
+W0109,P013,Drywall,556,3,2,Clear,329.87,1140.6
+W0110,P013,Drywall,807,3,9,Clear,508.12,1800.05
+W0111,P013,Drywall,566,3,7,Occupied,488.5,1437.64
+W0112,P013,Floor tiling,367,5,2,Occupied,538.59,450.94
+W0113,P013,Floor tiling,265,4,8,Restricted,295.39,297.14
+W0114,P013,Floor tiling,554,5,3,Occupied,640.58,692.67
+W0115,P013,Firestopping,517,2,6,Restricted,216.83,211.68
+W0116,P013,Firestopping,424,2,7,Restricted,153.67,182.8
+W0117,P013,Firestopping,609,4,4,Clear,272.61,252.69
+W0118,P014,Drywall,466,2,12,Restricted,329.03,1028.91
+W0119,P014,Drywall,144,5,11,Restricted,118.78,328.25
+W0120,P014,Drywall,239,2,7,Occupied,176.84,567.01
+W0121,P014,Floor tiling,706,1,1,Clear,612.03,732.36
+W0122,P014,Floor tiling,632,2,1,Occupied,666.6,658.82
+W0123,P014,Floor tiling,612,5,5,Restricted,808.95,705.89
+W0124,P014,Firestopping,582,1,7,Restricted,200.38,270.66
+W0125,P014,Firestopping,404,4,6,Clear,175.93,164.5
+W0126,P014,Firestopping,650,2,12,Restricted,249.43,287.98
+W0127,P015,Drywall,465,4,2,Restricted,486.15,1074.95
+W0128,P015,Drywall,718,2,11,Occupied,505.92,1728.01
+W0129,P015,Drywall,843,5,5,Clear,639.66,1961.9
+W0130,P015,Floor tiling,104,3,6,Occupied,104.6,118.98
+W0131,P015,Floor tiling,162,5,1,Restricted,238.46,197.0
+W0132,P015,Floor tiling,228,5,8,Occupied,285.78,258.23
+W0133,P015,Firestopping,440,5,11,Occupied,261.31,204.81
+W0134,P015,Firestopping,557,4,10,Restricted,265.65,257.92
+W0135,P015,Firestopping,87,5,5,Occupied,56.79,41.51
+W0136,P016,Drywall,339,3,6,Occupied,272.32,748.63
+W0137,P016,Drywall,351,2,7,Restricted,241.66,741.55
+W0138,P016,Drywall,57,2,12,Occupied,45.31,124.42
+W0139,P016,Floor tiling,46,2,4,Clear,42.32,48.2
+W0140,P016,Floor tiling,600,3,6,Clear,516.56,661.78
+W0141,P016,Floor tiling,376,2,3,Occupied,450.7,401.53
+W0142,P016,Firestopping,691,4,11,Restricted,391.37,315.07
+W0143,P016,Firestopping,457,4,4,Occupied,288.74,200.46
+W0144,P016,Firestopping,100,1,7,Occupied,42.05,41.3
+W0145,P017,Drywall,570,1,12,Clear,381.29,1103.0
+W0146,P017,Drywall,273,2,1,Restricted,206.43,622.65
+W0147,P017,Drywall,670,5,6,Clear,562.0,1501.73
+W0148,P017,Floor tiling,833,4,2,Clear,865.1,1014.08
+W0149,P017,Floor tiling,490,3,10,Clear,391.93,555.4
+W0150,P017,Floor tiling,69,2,2,Occupied,69.96,80.27
+W0151,P017,Firestopping,587,1,11,Occupied,284.92,254.47
+W0152,P017,Firestopping,639,5,3,Clear,317.95,299.68
+W0153,P017,Firestopping,544,5,7,Clear,285.78,237.56
+W0154,P018,Drywall,535,4,4,Clear,271.87,1292.18
+W0155,P018,Drywall,672,5,11,Clear,370.3,1524.42
+W0156,P018,Drywall,132,2,7,Occupied,79.02,306.12
+W0157,P018,Floor tiling,587,2,6,Occupied,596.58,734.03
+W0158,P018,Floor tiling,557,2,10,Restricted,460.01,635.41
+W0159,P018,Floor tiling,191,5,11,Occupied,198.46,235.11
+W0160,P018,Firestopping,442,5,3,Restricted,232.56,228.73
+W0161,P018,Firestopping,106,1,5,Clear,34.47,41.31
+W0162,P018,Firestopping,821,4,11,Restricted,383.98,341.27
+W0163,P019,Drywall,649,5,4,Restricted,439.1,1424.77
+W0164,P019,Drywall,767,5,11,Clear,380.82,1827.84
+W0165,P019,Drywall,469,4,8,Clear,247.74,1093.94
+W0166,P019,Floor tiling,282,1,2,Restricted,236.57,311.05
+W0167,P019,Floor tiling,749,2,10,Restricted,653.18,854.82
+W0168,P019,Floor tiling,675,5,12,Restricted,706.6,787.02
+W0169,P019,Firestopping,587,1,7,Clear,166.43,233.41
+W0170,P019,Firestopping,122,4,7,Occupied,68.39,50.75
+W0171,P019,Firestopping,391,4,2,Clear,126.7,171.4
+W0172,P020,Drywall,253,3,10,Clear,125.05,529.54
+W0173,P020,Drywall,555,2,10,Clear,232.12,1139.16
+W0174,P020,Drywall,832,2,6,Restricted,475.76,1828.35
+W0175,P020,Floor tiling,275,1,5,Occupied,216.18,303.16
+W0176,P020,Floor tiling,262,3,1,Clear,233.27,285.32
+W0177,P020,Floor tiling,418,5,7,Clear,398.58,437.9
+W0178,P020,Firestopping,781,3,11,Occupied,361.33,355.81
+W0179,P020,Firestopping,240,5,6,Clear,82.62,109.54
+W0180,P020,Firestopping,195,1,8,Clear,50.88,80.03
+W0181,P021,Drywall,47,5,1,Clear,29.31,118.41
+W0182,P021,Drywall,129,1,7,Clear,51.96,270.09
+W0183,P021,Drywall,518,2,11,Restricted,326.88,1120.13
+W0184,P021,Floor tiling,542,5,11,Clear,505.6,601.09
+W0185,P021,Floor tiling,246,5,8,Occupied,356.61,288.38
+W0186,P021,Floor tiling,838,1,4,Restricted,709.4,959.49
+W0187,P021,Firestopping,688,3,5,Restricted,311.65,306.04
+W0188,P021,Firestopping,297,4,5,Restricted,143.46,125.77
+W0189,P021,Firestopping,55,5,9,Clear,27.39,24.89
+W0190,P022,Drywall,231,1,10,Clear,114.16,490.18
+W0191,P022,Drywall,684,3,2,Occupied,591.5,1576.67
+W0192,P022,Drywall,488,5,7,Restricted,459.44,1165.08
+W0193,P022,Floor tiling,113,5,5,Restricted,135.74,133.71
+W0194,P022,Floor tiling,625,1,6,Restricted,593.55,688.5
+W0195,P022,Floor tiling,832,5,3,Clear,1044.14,1060.54
+W0196,P022,Firestopping,727,5,11,Clear,323.9,309.71
+W0197,P022,Firestopping,465,2,10,Occupied,253.5,214.65
+W0198,P022,Firestopping,257,4,9,Occupied,150.49,119.46
+W0199,P023,Drywall,50,2,7,Restricted,27.91,111.5
+W0200,P023,Drywall,370,4,5,Clear,240.04,789.62
+W0201,P023,Drywall,593,2,3,Occupied,361.68,1218.07
+W0202,P023,Floor tiling,201,5,9,Restricted,228.22,238.2
+W0203,P023,Floor tiling,752,1,9,Restricted,597.26,873.19
+W0204,P023,Floor tiling,632,3,2,Occupied,617.56,708.69
+W0205,P023,Firestopping,773,3,2,Clear,362.79,324.59
+W0206,P023,Firestopping,205,2,12,Occupied,100.25,89.68
+W0207,P023,Firestopping,345,4,5,Restricted,231.4,160.8
+W0208,P024,Drywall,48,4,7,Occupied,35.33,118.38
+W0209,P024,Drywall,314,2,5,Restricted,173.08,700.99
+W0210,P024,Drywall,289,4,1,Restricted,242.77,667.73
+W0211,P024,Floor tiling,200,1,6,Occupied,160.2,215.74
+W0212,P024,Floor tiling,427,2,12,Clear,268.99,448.81
+W0213,P024,Floor tiling,408,2,2,Clear,269.16,454.86
+W0214,P024,Firestopping,238,4,9,Restricted,86.98,106.7
+W0215,P024,Firestopping,149,2,4,Occupied,58.45,66.13
+W0216,P024,Firestopping,125,5,8,Occupied,57.4,56.03
+W0217,P025,Drywall,151,2,7,Restricted,80.42,319.81
+W0218,P025,Drywall,118,3,7,Restricted,81.19,262.14
+W0219,P025,Drywall,174,1,11,Restricted,90.43,381.34
+W0220,P025,Floor tiling,513,5,5,Occupied,704.19,622.68
+W0221,P025,Floor tiling,368,1,3,Restricted,386.28,394.29
+W0222,P025,Floor tiling,803,4,2,Restricted,886.78,946.0
+W0223,P025,Firestopping,254,4,5,Clear,101.76,115.99
+W0224,P025,Firestopping,404,1,11,Restricted,131.5,172.55
+W0225,P025,Firestopping,749,4,3,Clear,318.03,329.77
+W0226,P026,Drywall,42,4,4,Restricted,39.25,96.15
+W0227,P026,Drywall,358,3,10,Restricted,224.01,806.75
+W0228,P026,Drywall,188,5,2,Restricted,188.7,470.66
+W0229,P026,Floor tiling,342,3,12,Clear,261.64,394.73
+W0230,P026,Floor tiling,348,1,2,Occupied,344.59,395.93
+W0231,P026,Floor tiling,98,3,12,Restricted,82.21,113.11
+W0232,P026,Firestopping,720,5,2,Occupied,291.14,327.69
+W0233,P026,Firestopping,720,1,10,Occupied,239.79,299.01
+W0234,P026,Firestopping,795,2,1,Occupied,460.81,349.23
+W0235,P027,Drywall,683,2,12,Restricted,429.14,1499.43
+W0236,P027,Drywall,395,3,12,Clear,224.86,902.78
+W0237,P027,Drywall,267,4,2,Restricted,236.97,651.28
+W0238,P027,Floor tiling,163,1,12,Restricted,119.94,185.42
+W0239,P027,Floor tiling,298,2,8,Restricted,282.92,337.63
+W0240,P027,Floor tiling,526,3,5,Restricted,569.44,608.15
+W0241,P027,Firestopping,183,3,1,Occupied,104.63,81.2
+W0242,P027,Firestopping,404,4,8,Clear,200.96,191.31
+W0243,P027,Firestopping,285,4,9,Restricted,157.11,132.33
+W0244,P028,Drywall,628,5,4,Restricted,514.26,1434.77
+W0245,P028,Drywall,604,3,6,Restricted,382.68,1381.73
+W0246,P028,Drywall,303,4,2,Restricted,262.08,744.29
+W0247,P028,Floor tiling,759,2,10,Clear,510.7,760.25
+W0248,P028,Floor tiling,649,2,11,Occupied,586.97,730.89
+W0249,P028,Floor tiling,661,1,4,Clear,459.76,705.23
+W0250,P028,Firestopping,641,2,12,Restricted,186.54,269.61
+W0251,P028,Firestopping,512,4,9,Clear,195.43,234.42
+W0252,P028,Firestopping,622,5,7,Restricted,302.24,291.84
+W0253,P029,Drywall,364,5,8,Restricted,314.21,885.96
+W0254,P029,Drywall,400,2,4,Occupied,282.66,907.9
+W0255,P029,Drywall,481,5,5,Occupied,399.92,1193.46
+W0256,P029,Floor tiling,238,2,11,Occupied,187.29,268.87
+W0257,P029,Floor tiling,833,2,10,Clear,508.46,960.45
+W0258,P029,Floor tiling,429,4,8,Restricted,456.88,509.5
+W0259,P029,Firestopping,274,2,5,Clear,85.26,119.88
+W0260,P029,Firestopping,217,3,3,Restricted,80.12,97.03
+W0261,P029,Firestopping,46,1,11,Clear,12.74,17.73
+W0262,P030,Drywall,405,5,4,Clear,272.01,988.64
+W0263,P030,Drywall,365,4,11,Occupied,334.69,873.62
+W0264,P030,Drywall,801,1,8,Occupied,467.34,1775.29
+W0265,P030,Floor tiling,221,4,6,Clear,159.1,258.0
+W0266,P030,Floor tiling,166,3,7,Restricted,143.15,195.59
+W0267,P030,Floor tiling,685,4,1,Occupied,965.1,918.68
+W0268,P030,Firestopping,594,4,2,Occupied,360.4,300.82
+W0269,P030,Firestopping,184,3,3,Clear,69.94,74.66
+W0270,P030,Firestopping,302,4,9,Occupied,140.91,147.42
+W0271,P031,Drywall,300,4,10,Clear,195.17,677.02
+W0272,P031,Drywall,438,3,11,Occupied,322.3,1029.43
+W0273,P031,Drywall,117,2,1,Restricted,85.99,248.73
+W0274,P031,Floor tiling,82,5,10,Clear,81.06,103.09
+W0275,P031,Floor tiling,68,2,3,Clear,46.23,70.48
+W0276,P031,Floor tiling,159,3,7,Restricted,179.3,179.43
+W0277,P031,Firestopping,704,3,9,Restricted,308.85,307.16
+W0278,P031,Firestopping,248,3,10,Occupied,95.19,101.95
+W0279,P031,Firestopping,416,4,3,Restricted,245.2,199.54
+W0280,P032,Drywall,171,1,1,Occupied,122.43,393.81
+W0281,P032,Drywall,732,1,12,Restricted,427.93,1577.89
+W0282,P032,Drywall,188,5,12,Occupied,129.13,427.08
+W0283,P032,Floor tiling,540,2,6,Restricted,450.73,559.9
+W0284,P032,Floor tiling,45,3,9,Restricted,52.33,55.48
+W0285,P032,Floor tiling,416,1,7,Clear,255.96,401.57
+W0286,P032,Firestopping,542,2,4,Restricted,210.73,215.64
+W0287,P032,Firestopping,322,3,2,Restricted,146.62,143.73
+W0288,P032,Firestopping,171,2,6,Restricted,60.72,75.22
+W0289,P033,Drywall,40,3,11,Occupied,25.8,91.95
+W0290,P033,Drywall,564,1,6,Occupied,292.49,1286.53
+W0291,P033,Drywall,426,2,3,Restricted,201.4,898.47
+W0292,P033,Floor tiling,515,1,3,Occupied,350.71,560.73
+W0293,P033,Floor tiling,120,3,3,Clear,81.88,128.79
+W0294,P033,Floor tiling,149,2,5,Clear,120.77,162.95
+W0295,P033,Firestopping,84,5,8,Restricted,36.97,37.34
+W0296,P033,Firestopping,206,4,2,Occupied,83.5,89.61
+W0297,P033,Firestopping,127,3,2,Clear,42.59,57.38
+W0298,P034,Drywall,156,5,6,Clear,119.83,370.83
+W0299,P034,Drywall,419,5,2,Restricted,408.64,1009.19
+W0300,P034,Drywall,689,5,4,Restricted,620.82,1650.76
+W0301,P034,Floor tiling,684,3,6,Clear,640.08,778.09
+W0302,P034,Floor tiling,836,1,10,Occupied,698.26,1003.6
+W0303,P034,Floor tiling,580,3,6,Restricted,574.42,647.27
+W0304,P034,Firestopping,690,5,9,Restricted,325.14,330.84
+W0305,P034,Firestopping,826,3,5,Restricted,379.1,350.22
+W0306,P034,Firestopping,339,2,12,Restricted,134.94,156.75
+W0307,P035,Drywall,174,5,5,Occupied,157.67,420.38
+W0308,P035,Drywall,213,3,4,Restricted,157.16,494.11
+W0309,P035,Drywall,710,1,9,Occupied,521.17,1539.61
+W0310,P035,Floor tiling,82,1,12,Occupied,72.76,88.83
+W0311,P035,Floor tiling,509,5,9,Occupied,653.15,656.26
+W0312,P035,Floor tiling,496,1,11,Clear,364.76,523.14
+W0313,P035,Firestopping,442,3,10,Occupied,206.0,217.58
+W0314,P035,Firestopping,308,5,7,Clear,131.45,135.34
+W0315,P035,Firestopping,259,1,6,Clear,88.72,97.79
+W0316,P036,Drywall,730,1,12,Restricted,356.92,1425.57
+W0317,P036,Drywall,356,5,7,Restricted,262.94,751.7
+W0318,P036,Drywall,631,4,11,Restricted,335.24,1433.05
+W0319,P036,Floor tiling,144,1,11,Occupied,104.8,163.2
+W0320,P036,Floor tiling,612,2,9,Occupied,509.47,709.67
+W0321,P036,Floor tiling,450,3,6,Occupied,387.06,512.24
+W0322,P036,Firestopping,132,2,10,Restricted,45.81,58.95
+W0323,P036,Firestopping,819,3,12,Clear,263.13,360.99
+W0324,P036,Firestopping,439,2,3,Clear,152.78,184.77
+W0325,P037,Drywall,696,2,1,Restricted,688.44,1515.77
+W0326,P037,Drywall,568,2,6,Clear,347.51,1186.16
+W0327,P037,Drywall,389,2,12,Restricted,259.71,827.64
+W0328,P037,Floor tiling,817,3,4,Restricted,824.0,952.62
+W0329,P037,Floor tiling,772,4,11,Occupied,1086.18,1005.17
+W0330,P037,Floor tiling,135,5,2,Occupied,189.28,169.16
+W0331,P037,Firestopping,473,4,5,Occupied,312.12,201.39
+W0332,P037,Firestopping,400,2,4,Occupied,198.95,167.04
+W0333,P037,Firestopping,193,1,2,Occupied,98.42,77.31
+W0334,P038,Drywall,542,5,5,Occupied,534.15,1334.08
+W0335,P038,Drywall,283,3,5,Restricted,211.72,681.28
+W0336,P038,Drywall,395,4,10,Restricted,322.98,904.49
+W0337,P038,Floor tiling,267,2,3,Restricted,295.11,282.13
+W0338,P038,Floor tiling,500,4,9,Restricted,557.24,622.07
+W0339,P038,Floor tiling,110,1,4,Clear,71.49,125.82
+W0340,P038,Firestopping,703,2,5,Restricted,317.72,282.1
+W0341,P038,Firestopping,72,2,7,Clear,26.4,29.28
+W0342,P038,Firestopping,160,1,2,Restricted,68.42,68.72
+W0343,P039,Drywall,547,3,10,Occupied,332.86,1339.29
+W0344,P039,Drywall,541,1,5,Clear,327.91,1179.32
+W0345,P039,Drywall,113,4,12,Occupied,92.95,265.0
+W0346,P039,Floor tiling,346,3,3,Restricted,335.57,377.55
+W0347,P039,Floor tiling,300,1,6,Occupied,280.75,345.26
+W0348,P039,Floor tiling,225,4,12,Occupied,244.2,249.72
+W0349,P039,Firestopping,192,3,7,Clear,67.13,71.66
+W0350,P039,Firestopping,452,1,6,Restricted,147.44,191.59
+W0351,P039,Firestopping,427,4,8,Clear,166.46,188.96
+W0352,P040,Drywall,54,3,6,Occupied,42.0,123.1
+W0353,P040,Drywall,689,5,9,Restricted,623.55,1737.67
+W0354,P040,Drywall,409,4,3,Occupied,413.98,1097.12
+W0355,P040,Floor tiling,392,4,10,Occupied,493.94,450.65
+W0356,P040,Floor tiling,525,3,8,Occupied,606.29,578.41
+W0357,P040,Floor tiling,437,3,7,Clear,339.26,485.86
+W0358,P040,Firestopping,353,1,5,Restricted,112.93,145.96
+W0359,P040,Firestopping,634,2,7,Clear,207.96,259.02
+W0360,P040,Firestopping,269,1,5,Clear,99.48,109.59
+W0361,P041,Drywall,656,5,3,Occupied,573.21,1683.96
+W0362,P041,Drywall,330,2,4,Clear,199.65,686.18
+W0363,P041,Drywall,290,5,9,Clear,191.93,676.88
+W0364,P041,Floor tiling,96,3,9,Clear,76.27,103.54
+W0365,P041,Floor tiling,701,2,3,Restricted,704.09,770.47
+W0366,P041,Floor tiling,332,2,5,Occupied,346.65,414.13
+W0367,P041,Firestopping,235,1,4,Restricted,98.5,102.04
+W0368,P041,Firestopping,146,5,5,Occupied,92.83,66.56
+W0369,P041,Firestopping,231,2,6,Restricted,80.25,93.29
+W0370,P042,Drywall,397,5,10,Occupied,255.29,1009.1
+W0371,P042,Drywall,656,1,9,Clear,186.33,1405.88
+W0372,P042,Drywall,438,3,6,Restricted,236.42,936.37
+W0373,P042,Floor tiling,842,1,9,Clear,449.36,820.9
+W0374,P042,Floor tiling,664,5,9,Occupied,612.79,842.59
+W0375,P042,Floor tiling,143,3,9,Clear,98.8,156.53
+W0376,P042,Firestopping,390,2,12,Restricted,114.39,169.74
+W0377,P042,Firestopping,221,1,9,Clear,46.39,88.11
+W0378,P042,Firestopping,88,5,1,Occupied,38.38,44.81
+W0379,P043,Drywall,698,5,11,Occupied,545.61,1605.1
+W0380,P043,Drywall,153,3,3,Occupied,96.69,356.53
+W0381,P043,Drywall,264,1,6,Occupied,156.4,576.48
+W0382,P043,Floor tiling,390,4,10,Restricted,348.51,428.93
+W0383,P043,Floor tiling,346,4,1,Restricted,321.45,428.25
+W0384,P043,Floor tiling,503,2,3,Occupied,495.03,555.63
+W0385,P043,Firestopping,460,1,5,Restricted,121.6,200.16
+W0386,P043,Firestopping,645,1,3,Restricted,193.69,252.47
+W0387,P043,Firestopping,372,3,8,Occupied,166.36,170.78
+W0388,P044,Drywall,237,5,1,Clear,171.28,569.38
+W0389,P044,Drywall,826,1,5,Restricted,428.8,1746.94
+W0390,P044,Drywall,367,3,3,Clear,241.85,796.77
+W0391,P044,Floor tiling,477,5,8,Clear,469.21,552.67
+W0392,P044,Floor tiling,263,1,1,Occupied,290.52,333.7
+W0393,P044,Floor tiling,366,5,8,Restricted,414.22,447.52
+W0394,P044,Firestopping,677,4,6,Occupied,431.01,314.35
+W0395,P044,Firestopping,538,5,3,Occupied,386.24,269.1
+W0396,P044,Firestopping,736,5,7,Clear,308.41,331.38
+W0397,P045,Drywall,144,1,12,Clear,72.22,300.27
+W0398,P045,Drywall,630,1,7,Occupied,402.37,1246.35
+W0399,P045,Drywall,644,3,2,Occupied,486.95,1481.84
+W0400,P045,Floor tiling,233,3,7,Occupied,216.59,265.87
+W0401,P045,Floor tiling,360,4,3,Occupied,421.83,444.93
+W0402,P045,Floor tiling,637,4,3,Restricted,597.8,802.97
+W0403,P045,Firestopping,684,5,12,Clear,254.07,304.54
+W0404,P045,Firestopping,838,4,6,Clear,307.32,369.75
+W0405,P045,Firestopping,840,4,11,Clear,300.82,365.44
+W0406,P046,Drywall,429,5,10,Clear,235.73,917.69
+W0407,P046,Drywall,230,4,4,Restricted,143.05,523.92
+W0408,P046,Drywall,409,2,12,Occupied,213.33,976.6
+W0409,P046,Floor tiling,424,1,6,Restricted,261.18,464.07
+W0410,P046,Floor tiling,722,2,5,Occupied,548.09,766.94
+W0411,P046,Floor tiling,465,5,3,Occupied,520.14,561.08
+W0412,P046,Firestopping,484,3,5,Occupied,237.41,201.34
+W0413,P046,Firestopping,370,1,5,Occupied,117.19,159.68
+W0414,P046,Firestopping,341,4,12,Restricted,168.17,149.87
+W0415,P047,Drywall,559,1,11,Occupied,281.23,1268.87
+W0416,P047,Drywall,698,1,2,Clear,382.62,1417.19
+W0417,P047,Drywall,828,5,4,Occupied,693.11,2101.64
+W0418,P047,Floor tiling,177,1,2,Restricted,185.94,201.55
+W0419,P047,Floor tiling,97,1,2,Restricted,79.74,105.34
+W0420,P047,Floor tiling,710,1,8,Restricted,563.03,761.1
+W0421,P047,Firestopping,755,5,9,Restricted,449.54,325.89
+W0422,P047,Firestopping,402,1,3,Restricted,153.51,164.75
+W0423,P047,Firestopping,686,4,3,Occupied,348.3,340.31
+W0424,P048,Drywall,754,1,11,Occupied,426.08,1731.01
+W0425,P048,Drywall,406,4,8,Occupied,308.52,936.99
+W0426,P048,Drywall,241,2,5,Restricted,169.64,586.86
+W0427,P048,Floor tiling,165,4,12,Clear,124.18,180.61
+W0428,P048,Floor tiling,493,4,8,Clear,380.71,555.25
+W0429,P048,Floor tiling,392,1,12,Clear,233.31,467.89
+W0430,P048,Firestopping,665,2,11,Occupied,257.19,293.1
+W0431,P048,Firestopping,819,3,7,Restricted,365.47,363.6
+W0432,P048,Firestopping,794,3,12,Restricted,278.21,371.48
+W0433,P049,Drywall,98,4,6,Restricted,79.83,238.76
+W0434,P049,Drywall,787,5,12,Restricted,643.93,1944.89
+W0435,P049,Drywall,405,1,2,Restricted,238.59,857.0
+W0436,P049,Floor tiling,40,3,9,Occupied,37.68,46.39
+W0437,P049,Floor tiling,66,1,12,Occupied,54.3,74.93
+W0438,P049,Floor tiling,175,2,8,Clear,125.93,173.2
+W0439,P049,Firestopping,374,2,11,Occupied,151.47,171.56
+W0440,P049,Firestopping,445,2,12,Occupied,184.0,195.43
+W0441,P049,Firestopping,221,4,4,Restricted,115.46,103.38
+W0442,P050,Drywall,316,4,9,Occupied,288.33,790.37
+W0443,P050,Drywall,347,3,9,Occupied,264.49,834.43
+W0444,P050,Drywall,235,5,6,Occupied,208.16,588.48
+W0445,P050,Floor tiling,819,2,1,Clear,734.21,907.1
+W0446,P050,Floor tiling,181,3,7,Restricted,160.8,219.93
+W0447,P050,Floor tiling,695,2,6,Clear,518.72,780.23
+W0448,P050,Firestopping,471,5,12,Restricted,198.91,216.54
+W0449,P050,Firestopping,838,3,3,Clear,341.88,347.07
+W0450,P050,Firestopping,247,4,11,Clear,103.05,110.22
+W0451,P051,Drywall,511,1,11,Clear,217.26,1097.02
+W0452,P051,Drywall,166,4,6,Restricted,145.81,387.97
+W0453,P051,Drywall,98,1,1,Restricted,67.94,206.72
+W0454,P051,Floor tiling,184,4,2,Occupied,220.34,223.56
+W0455,P051,Floor tiling,204,1,8,Occupied,150.99,234.61
+W0456,P051,Floor tiling,813,5,6,Occupied,884.36,1026.33
+W0457,P051,Firestopping,331,1,5,Restricted,121.76,126.12
+W0458,P051,Firestopping,616,3,8,Clear,235.51,244.79
+W0459,P051,Firestopping,535,2,9,Clear,169.44,211.36
+W0460,P052,Drywall,184,1,11,Clear,58.23,391.43
+W0461,P052,Drywall,107,1,2,Occupied,53.4,247.63
+W0462,P052,Drywall,533,5,7,Clear,306.27,1163.7
+W0463,P052,Floor tiling,453,1,11,Occupied,294.02,514.12
+W0464,P052,Floor tiling,228,5,3,Restricted,231.93,249.11
+W0465,P052,Floor tiling,89,4,12,Restricted,72.05,108.5
+W0466,P052,Firestopping,446,1,8,Occupied,123.63,200.3
+W0467,P052,Firestopping,188,5,7,Restricted,78.28,81.79
+W0468,P052,Firestopping,792,5,2,Occupied,412.3,402.57
+W0469,P053,Drywall,218,3,12,Restricted,112.71,527.89
+W0470,P053,Drywall,635,4,5,Clear,351.94,1375.92
+W0471,P053,Drywall,730,3,12,Clear,339.2,1450.88
+W0472,P053,Floor tiling,249,3,2,Restricted,209.88,271.73
+W0473,P053,Floor tiling,111,2,1,Restricted,99.88,124.54
+W0474,P053,Floor tiling,425,3,5,Clear,333.67,449.01
+W0475,P053,Firestopping,725,1,6,Occupied,257.9,302.8
+W0476,P053,Firestopping,812,2,11,Occupied,306.17,352.96
+W0477,P053,Firestopping,436,1,9,Clear,123.24,176.01
+W0478,P054,Drywall,599,3,7,Restricted,349.61,1355.85
+W0479,P054,Drywall,595,4,4,Restricted,475.82,1260.5
+W0480,P054,Drywall,375,1,6,Clear,175.17,787.67
+W0481,P054,Floor tiling,660,5,1,Restricted,771.79,793.7
+W0482,P054,Floor tiling,157,1,8,Restricted,103.22,163.88
+W0483,P054,Floor tiling,638,1,2,Occupied,583.96,717.46
+W0484,P054,Firestopping,834,4,3,Occupied,448.07,406.95
+W0485,P054,Firestopping,446,4,4,Occupied,284.03,201.17
+W0486,P054,Firestopping,337,3,12,Restricted,129.09,138.58
+W0487,P055,Drywall,840,1,6,Clear,408.88,1654.04
+W0488,P055,Drywall,723,1,12,Clear,318.91,1618.82
+W0489,P055,Drywall,425,5,4,Occupied,349.22,1056.38
+W0490,P055,Floor tiling,448,1,12,Occupied,336.77,501.5
+W0491,P055,Floor tiling,447,5,7,Occupied,468.2,560.25
+W0492,P055,Floor tiling,737,3,11,Occupied,669.46,912.54
+W0493,P055,Firestopping,356,2,3,Occupied,143.78,157.2
+W0494,P055,Firestopping,284,3,3,Occupied,141.51,122.16
+W0495,P055,Firestopping,591,2,4,Restricted,234.05,275.45
+W0496,P056,Drywall,569,2,2,Occupied,391.77,1314.71
+W0497,P056,Drywall,74,5,6,Restricted,60.29,165.34
+W0498,P056,Drywall,488,1,12,Clear,211.46,1044.23
+W0499,P056,Floor tiling,775,5,3,Restricted,796.95,919.21
+W0500,P056,Floor tiling,595,5,6,Restricted,649.76,721.08
+W0501,P056,Floor tiling,709,3,10,Clear,564.21,783.26
+W0502,P056,Firestopping,99,5,8,Clear,36.91,41.57
+W0503,P056,Firestopping,655,2,5,Clear,201.46,257.03
+W0504,P056,Firestopping,779,2,6,Restricted,215.71,319.63
+W0505,P057,Drywall,112,2,3,Clear,68.05,248.02
+W0506,P057,Drywall,653,1,7,Occupied,375.44,1470.74
+W0507,P057,Drywall,471,1,10,Occupied,288.2,1077.71
+W0508,P057,Floor tiling,724,1,10,Occupied,671.67,777.08
+W0509,P057,Floor tiling,693,3,2,Occupied,759.15,748.93
+W0510,P057,Floor tiling,846,2,8,Clear,600.12,892.12
+W0511,P057,Firestopping,67,5,8,Restricted,32.14,31.05
+W0512,P057,Firestopping,734,5,5,Occupied,460.16,348.68
+W0513,P057,Firestopping,74,5,5,Occupied,42.62,35.01
+W0514,P058,Drywall,783,3,10,Clear,437.23,1655.27
+W0515,P058,Drywall,419,2,5,Restricted,253.53,1017.51
+W0516,P058,Drywall,533,3,7,Restricted,376.05,1206.09
+W0517,P058,Floor tiling,582,5,1,Occupied,818.58,716.63
+W0518,P058,Floor tiling,174,1,12,Restricted,139.28,191.06
+W0519,P058,Floor tiling,285,3,4,Clear,225.43,356.11
+W0520,P058,Firestopping,326,3,5,Occupied,137.21,140.55
+W0521,P058,Firestopping,186,5,1,Clear,89.11,86.86
+W0522,P058,Firestopping,96,4,5,Clear,34.0,42.36
+W0523,P059,Drywall,190,1,8,Restricted,94.53,398.07
+W0524,P059,Drywall,622,4,2,Occupied,583.82,1632.52
+W0525,P059,Drywall,850,2,6,Occupied,639.49,2179.58
+W0526,P059,Floor tiling,788,3,12,Restricted,654.96,862.2
+W0527,P059,Floor tiling,808,4,6,Occupied,851.52,979.93
+W0528,P059,Floor tiling,377,5,4,Restricted,467.8,461.5
+W0529,P059,Firestopping,611,1,8,Clear,184.22,227.73
+W0530,P059,Firestopping,314,4,12,Occupied,164.96,143.75
+W0531,P059,Firestopping,647,5,4,Occupied,392.63,314.74
+W0532,P060,Drywall,420,2,7,Clear,200.01,826.15
+W0533,P060,Drywall,604,2,4,Restricted,323.04,1280.39
+W0534,P060,Drywall,601,3,12,Occupied,381.74,1428.69
+W0535,P060,Floor tiling,255,5,4,Restricted,259.05,309.84
+W0536,P060,Floor tiling,325,1,9,Restricted,238.09,367.62
+W0537,P060,Floor tiling,689,3,1,Clear,524.53,762.75
+W0538,P060,Firestopping,611,4,1,Restricted,279.28,268.35
+W0539,P060,Firestopping,525,4,12,Restricted,229.1,227.23
+W0540,P060,Firestopping,465,5,1,Clear,203.16,223.51
+W0541,P061,Drywall,737,3,6,Clear,370.08,1735.09
+W0542,P061,Drywall,192,2,3,Occupied,130.84,432.04
+W0543,P061,Drywall,115,1,3,Clear,64.22,231.17
+W0544,P061,Floor tiling,277,3,8,Clear,230.98,298.02
+W0545,P061,Floor tiling,289,1,9,Restricted,214.88,329.65
+W0546,P061,Floor tiling,75,5,12,Clear,74.02,78.22
+W0547,P061,Firestopping,653,5,6,Clear,286.68,295.35
+W0548,P061,Firestopping,303,2,8,Restricted,88.22,125.06
+W0549,P061,Firestopping,768,2,5,Clear,268.22,330.88
+W0550,P062,Drywall,122,4,10,Restricted,90.77,286.76
+W0551,P062,Drywall,812,1,1,Restricted,566.59,1751.61
+W0552,P062,Drywall,362,5,4,Clear,306.62,812.51
+W0553,P062,Floor tiling,381,3,10,Restricted,346.55,455.23
+W0554,P062,Floor tiling,288,1,9,Restricted,229.06,321.66
+W0555,P062,Floor tiling,715,2,7,Restricted,517.74,809.49
+W0556,P062,Firestopping,605,1,7,Occupied,228.43,273.4
+W0557,P062,Firestopping,41,1,12,Occupied,14.69,17.18
+W0558,P062,Firestopping,283,1,11,Clear,76.71,101.29
+W0559,P063,Drywall,484,2,10,Occupied,316.71,1158.94
+W0560,P063,Drywall,436,3,2,Restricted,307.81,1044.66
+W0561,P063,Drywall,713,1,11,Clear,340.06,1467.02
+W0562,P063,Floor tiling,579,5,6,Clear,536.55,684.94
+W0563,P063,Floor tiling,337,3,4,Occupied,346.34,353.4
+W0564,P063,Floor tiling,287,1,2,Occupied,307.23,321.84
+W0565,P063,Firestopping,747,3,9,Occupied,285.78,339.98
+W0566,P063,Firestopping,727,3,1,Clear,304.2,351.02
+W0567,P063,Firestopping,78,2,1,Restricted,36.3,35.65
+W0568,P064,Drywall,724,2,7,Clear,428.94,1482.09
+W0569,P064,Drywall,827,2,5,Clear,533.65,1829.12
+W0570,P064,Drywall,536,3,3,Occupied,403.5,1251.03
+W0571,P064,Floor tiling,356,5,3,Clear,364.88,439.02
+W0572,P064,Floor tiling,747,2,7,Occupied,838.59,814.28
+W0573,P064,Floor tiling,445,3,3,Restricted,555.39,540.75
+W0574,P064,Firestopping,356,2,12,Restricted,124.16,157.71
+W0575,P064,Firestopping,658,1,2,Clear,222.6,286.51
+W0576,P064,Firestopping,164,5,12,Occupied,97.31,74.82
+W0577,P065,Drywall,552,1,10,Occupied,298.5,1189.36
+W0578,P065,Drywall,622,5,9,Clear,365.92,1474.55
+W0579,P065,Drywall,816,3,6,Occupied,496.15,1948.63
+W0580,P065,Floor tiling,653,1,3,Occupied,559.26,689.76
+W0581,P065,Floor tiling,477,1,1,Restricted,410.65,530.15
+W0582,P065,Floor tiling,367,2,8,Restricted,327.3,394.65
+W0583,P065,Firestopping,624,4,8,Occupied,311.01,266.71
+W0584,P065,Firestopping,475,1,4,Occupied,155.14,198.84
+W0585,P065,Firestopping,467,2,2,Restricted,165.02,187.13
+W0586,P066,Drywall,348,3,12,Restricted,217.5,806.05
+W0587,P066,Drywall,719,5,1,Occupied,723.57,1949.98
+W0588,P066,Drywall,307,1,10,Clear,167.93,703.55
+W0589,P066,Floor tiling,785,5,5,Restricted,1168.09,873.31
+W0590,P066,Floor tiling,223,2,1,Occupied,250.5,251.49
+W0591,P066,Floor tiling,689,5,7,Clear,583.11,765.21
+W0592,P066,Firestopping,191,3,3,Clear,75.47,81.68
+W0593,P066,Firestopping,566,3,12,Restricted,256.71,257.25
+W0594,P066,Firestopping,590,3,3,Clear,225.58,260.37
+W0595,P067,Drywall,712,5,1,Restricted,553.36,1725.67
+W0596,P067,Drywall,802,4,8,Occupied,589.72,1747.56
+W0597,P067,Drywall,415,2,2,Occupied,239.13,931.13
+W0598,P067,Floor tiling,228,1,3,Occupied,176.42,248.76
+W0599,P067,Floor tiling,484,2,7,Occupied,420.09,540.5
+W0600,P067,Floor tiling,338,3,2,Occupied,355.22,378.79
+W0601,P067,Firestopping,780,2,8,Restricted,275.52,345.13
+W0602,P067,Firestopping,542,3,1,Clear,191.44,233.33
+W0603,P067,Firestopping,817,1,5,Clear,227.87,332.73
+W0604,P068,Drywall,461,2,10,Clear,250.62,985.7
+W0605,P068,Drywall,77,5,6,Clear,58.3,171.16
+W0606,P068,Drywall,486,3,3,Restricted,333.07,992.03
+W0607,P068,Floor tiling,304,2,7,Occupied,310.6,350.51
+W0608,P068,Floor tiling,247,3,11,Clear,228.46,284.81
+W0609,P068,Floor tiling,133,4,3,Restricted,170.13,159.85
+W0610,P068,Firestopping,426,1,9,Clear,132.57,179.03
+W0611,P068,Firestopping,345,1,8,Restricted,121.81,153.49
+W0612,P068,Firestopping,340,3,2,Restricted,149.91,161.38
+W0613,P069,Drywall,139,2,1,Clear,111.65,306.51
+W0614,P069,Drywall,718,2,1,Restricted,589.08,1540.76
+W0615,P069,Drywall,401,2,6,Clear,239.58,863.13
+W0616,P069,Floor tiling,366,4,8,Occupied,426.47,420.54
+W0617,P069,Floor tiling,140,3,2,Restricted,156.86,162.64
+W0618,P069,Floor tiling,369,3,5,Occupied,440.01,429.88
+W0619,P069,Firestopping,581,3,1,Clear,322.04,229.08
+W0620,P069,Firestopping,156,4,8,Clear,66.17,66.82
+W0621,P069,Firestopping,324,3,6,Clear,125.14,125.67
+W0622,P070,Drywall,345,5,7,Occupied,350.07,837.1
+W0623,P070,Drywall,777,5,5,Clear,660.19,1713.26
+W0624,P070,Drywall,161,3,9,Restricted,95.54,370.46
+W0625,P070,Floor tiling,582,2,12,Clear,550.19,633.23
+W0626,P070,Floor tiling,480,4,9,Restricted,527.72,535.06
+W0627,P070,Floor tiling,538,2,3,Occupied,525.92,640.71
+W0628,P070,Firestopping,710,4,12,Restricted,395.47,333.05
+W0629,P070,Firestopping,711,5,5,Occupied,458.71,344.29
+W0630,P070,Firestopping,177,5,1,Occupied,125.2,89.89
+W0631,P071,Drywall,643,5,12,Clear,317.92,1549.91
+W0632,P071,Drywall,359,4,3,Clear,209.46,853.05
+W0633,P071,Drywall,721,3,3,Clear,354.39,1566.8
+W0634,P071,Floor tiling,438,4,1,Occupied,439.67,567.78
+W0635,P071,Floor tiling,506,3,6,Clear,308.88,542.97
+W0636,P071,Floor tiling,363,2,7,Clear,223.56,422.05
+W0637,P071,Firestopping,422,1,5,Restricted,155.45,177.68
+W0638,P071,Firestopping,689,1,7,Restricted,244.9,306.95
+W0639,P071,Firestopping,271,4,9,Clear,96.61,113.23
+W0640,P072,Drywall,89,5,3,Occupied,89.45,221.8
+W0641,P072,Drywall,805,2,12,Occupied,477.02,1867.61
+W0642,P072,Drywall,60,2,9,Occupied,34.58,144.68
+W0643,P072,Floor tiling,451,5,4,Clear,401.71,530.45
+W0644,P072,Floor tiling,689,5,1,Clear,587.22,887.29
+W0645,P072,Floor tiling,819,2,4,Restricted,639.34,919.81
+W0646,P072,Firestopping,382,3,7,Restricted,156.86,159.92
+W0647,P072,Firestopping,581,3,6,Clear,177.23,243.02
+W0648,P072,Firestopping,289,1,2,Restricted,100.77,120.42
+W0649,P073,Drywall,282,1,5,Restricted,182.27,598.37
+W0650,P073,Drywall,260,1,7,Clear,145.99,500.38
+W0651,P073,Drywall,613,2,11,Restricted,387.97,1409.68
+W0652,P073,Floor tiling,181,3,10,Clear,162.46,185.03
+W0653,P073,Floor tiling,207,5,1,Occupied,254.03,249.43
+W0654,P073,Floor tiling,222,1,1,Restricted,208.83,255.9
+W0655,P073,Firestopping,755,3,9,Restricted,340.83,336.64
+W0656,P073,Firestopping,586,4,12,Restricted,275.81,272.93
+W0657,P073,Firestopping,121,3,12,Restricted,52.42,53.97
+W0658,P074,Drywall,270,1,4,Occupied,126.37,614.68
+W0659,P074,Drywall,217,4,8,Restricted,123.31,502.12
+W0660,P074,Drywall,122,2,7,Clear,52.78,248.44
+W0661,P074,Floor tiling,115,4,3,Restricted,81.58,141.28
+W0662,P074,Floor tiling,233,4,9,Restricted,172.13,269.18
+W0663,P074,Floor tiling,477,5,9,Clear,298.02,522.22
+W0664,P074,Firestopping,695,5,1,Restricted,298.27,327.65
+W0665,P074,Firestopping,473,4,10,Occupied,239.32,231.81
+W0666,P074,Firestopping,533,1,6,Restricted,126.65,205.22
+W0667,P075,Drywall,306,4,3,Occupied,278.12,783.45
+W0668,P075,Drywall,174,3,1,Restricted,114.11,394.02
+W0669,P075,Drywall,62,4,8,Clear,43.37,141.37
+W0670,P075,Floor tiling,392,4,9,Restricted,419.14,424.31
+W0671,P075,Floor tiling,83,5,9,Clear,78.25,93.39
+W0672,P075,Floor tiling,417,3,9,Clear,382.48,477.61
+W0673,P075,Firestopping,220,2,10,Occupied,94.21,95.94
+W0674,P075,Firestopping,594,3,4,Restricted,277.62,254.83
+W0675,P075,Firestopping,341,2,6,Restricted,158.48,141.52
+W0676,P076,Drywall,758,2,8,Clear,399.9,1621.7
+W0677,P076,Drywall,545,2,4,Restricted,319.98,1280.9
+W0678,P076,Drywall,474,4,4,Occupied,391.15,1179.09
+W0679,P076,Floor tiling,202,4,1,Restricted,260.65,243.33
+W0680,P076,Floor tiling,214,2,7,Clear,154.44,241.23
+W0681,P076,Floor tiling,723,3,8,Restricted,602.77,825.99
+W0682,P076,Firestopping,648,4,11,Restricted,324.7,273.21
+W0683,P076,Firestopping,754,2,2,Clear,261.28,306.07
+W0684,P076,Firestopping,475,1,2,Clear,135.08,199.39
+W0685,P077,Drywall,306,2,3,Restricted,209.93,642.35
+W0686,P077,Drywall,59,4,2,Clear,49.01,151.48
+W0687,P077,Drywall,158,4,8,Restricted,115.04,380.93
+W0688,P077,Floor tiling,840,3,3,Occupied,952.8,975.87
+W0689,P077,Floor tiling,545,3,12,Clear,501.27,605.01
+W0690,P077,Floor tiling,161,4,8,Clear,154.0,188.62
+W0691,P077,Firestopping,824,2,7,Restricted,301.95,342.6
+W0692,P077,Firestopping,611,1,9,Clear,183.15,264.11
+W0693,P077,Firestopping,410,2,11,Occupied,161.39,193.35
+W0694,P078,Drywall,748,1,2,Occupied,434.09,1544.11
+W0695,P078,Drywall,247,4,5,Restricted,253.62,542.62
+W0696,P078,Drywall,457,3,7,Clear,293.95,1004.84
+W0697,P078,Floor tiling,789,4,10,Restricted,767.18,875.17
+W0698,P078,Floor tiling,781,2,8,Clear,439.43,794.1
+W0699,P078,Floor tiling,146,5,12,Clear,136.42,171.83
+W0700,P078,Firestopping,141,2,7,Occupied,63.97,61.94
+W0701,P078,Firestopping,794,1,2,Occupied,323.19,334.45
+W0702,P078,Firestopping,685,3,3,Restricted,292.24,298.8
+W0703,P079,Drywall,241,1,10,Restricted,104.78,540.19
+W0704,P079,Drywall,826,1,4,Occupied,518.44,1776.26
+W0705,P079,Drywall,480,1,7,Occupied,256.37,1039.27
+W0706,P079,Floor tiling,188,2,2,Clear,138.26,192.21
+W0707,P079,Floor tiling,794,1,8,Occupied,756.93,883.59
+W0708,P079,Floor tiling,615,1,8,Occupied,589.62,734.73
+W0709,P079,Firestopping,265,1,1,Occupied,117.85,110.0
+W0710,P079,Firestopping,235,5,2,Clear,92.1,106.75
+W0711,P079,Firestopping,535,1,4,Occupied,201.44,215.89
+W0712,P080,Drywall,147,2,11,Occupied,102.04,348.3
+W0713,P080,Drywall,559,3,6,Clear,255.21,1306.52
+W0714,P080,Drywall,361,4,8,Restricted,310.08,881.57
+W0715,P080,Floor tiling,654,4,4,Clear,549.31,748.99
+W0716,P080,Floor tiling,403,4,7,Clear,359.21,481.52
+W0717,P080,Floor tiling,241,1,7,Clear,146.74,226.36
+W0718,P080,Firestopping,520,3,2,Restricted,225.58,228.96
+W0719,P080,Firestopping,355,2,11,Occupied,122.06,155.77
+W0720,P080,Firestopping,420,4,5,Clear,159.24,170.71
+W0721,P081,Drywall,839,4,8,Occupied,717.44,1981.46
+W0722,P081,Drywall,44,5,5,Clear,27.86,102.68
+W0723,P081,Drywall,789,2,9,Clear,344.72,1677.73
+W0724,P081,Floor tiling,831,4,12,Occupied,885.41,1064.23
+W0725,P081,Floor tiling,241,5,8,Clear,182.6,274.19
+W0726,P081,Floor tiling,674,1,2,Occupied,584.85,798.28
+W0727,P081,Firestopping,214,5,6,Clear,83.57,106.59
+W0728,P081,Firestopping,238,1,6,Occupied,75.42,113.35
+W0729,P081,Firestopping,372,1,6,Clear,116.15,155.51
+W0730,P082,Drywall,118,5,1,Occupied,123.95,273.1
+W0731,P082,Drywall,110,4,10,Clear,81.63,274.79
+W0732,P082,Drywall,242,4,4,Occupied,236.77,598.93
+W0733,P082,Floor tiling,794,2,6,Restricted,831.75,896.18
+W0734,P082,Floor tiling,356,5,3,Occupied,423.07,430.02
+W0735,P082,Floor tiling,144,3,11,Clear,118.42,158.1
+W0736,P082,Firestopping,541,2,2,Clear,234.17,211.61
+W0737,P082,Firestopping,83,5,9,Occupied,51.89,40.1
+W0738,P082,Firestopping,510,2,9,Restricted,236.72,222.89
+W0739,P083,Drywall,284,2,9,Restricted,181.69,621.15
+W0740,P083,Drywall,572,1,2,Occupied,369.17,1240.44
+W0741,P083,Drywall,586,4,2,Occupied,548.4,1546.53
+W0742,P083,Floor tiling,309,1,3,Occupied,244.69,342.71
+W0743,P083,Floor tiling,196,4,9,Occupied,213.15,229.2
+W0744,P083,Floor tiling,805,3,2,Occupied,930.76,948.21
+W0745,P083,Firestopping,74,3,11,Restricted,27.67,32.42
+W0746,P083,Firestopping,86,1,4,Restricted,35.98,34.53
+W0747,P083,Firestopping,180,2,10,Restricted,54.67,79.68
+W0748,P084,Drywall,280,1,5,Clear,120.9,551.49
+W0749,P084,Drywall,694,1,5,Clear,318.72,1461.59
+W0750,P084,Drywall,731,1,10,Occupied,507.78,1530.0
+W0751,P084,Floor tiling,137,5,12,Clear,150.04,168.15
+W0752,P084,Floor tiling,92,4,3,Clear,83.13,118.67
+W0753,P084,Floor tiling,690,4,4,Occupied,837.26,902.47
+W0754,P084,Firestopping,493,5,6,Occupied,284.41,240.42
+W0755,P084,Firestopping,638,2,9,Clear,223.19,274.49
+W0756,P084,Firestopping,656,2,10,Restricted,238.58,283.46
+W0757,P085,Drywall,105,1,11,Clear,63.33,212.39
+W0758,P085,Drywall,156,4,1,Clear,114.28,372.84
+W0759,P085,Drywall,488,4,5,Clear,385.22,1108.28
+W0760,P085,Floor tiling,490,3,12,Restricted,536.35,539.16
+W0761,P085,Floor tiling,657,4,8,Restricted,778.23,766.61
+W0762,P085,Floor tiling,792,2,1,Clear,716.91,904.74
+W0763,P085,Firestopping,128,1,9,Occupied,70.95,54.42
+W0764,P085,Firestopping,681,5,9,Clear,330.92,308.13
+W0765,P085,Firestopping,327,1,4,Occupied,167.39,139.51
+W0766,P086,Drywall,192,1,10,Occupied,117.29,431.48
+W0767,P086,Drywall,279,4,5,Restricted,224.05,725.85
+W0768,P086,Drywall,147,3,5,Clear,88.29,321.54
+W0769,P086,Floor tiling,403,5,3,Clear,470.96,475.78
+W0770,P086,Floor tiling,573,5,12,Restricted,682.47,655.04
+W0771,P086,Floor tiling,147,1,11,Restricted,130.49,166.26
+W0772,P086,Firestopping,536,5,4,Restricted,264.95,255.8
+W0773,P086,Firestopping,375,2,12,Restricted,158.32,153.37
+W0774,P086,Firestopping,111,1,10,Clear,38.07,46.41
+W0775,P087,Drywall,104,2,1,Clear,49.18,208.61
+W0776,P087,Drywall,426,3,3,Occupied,250.57,980.37
+W0777,P087,Drywall,659,5,12,Clear,381.25,1587.51
+W0778,P087,Floor tiling,522,3,9,Restricted,469.81,585.33
+W0779,P087,Floor tiling,704,1,4,Occupied,538.52,800.57
+W0780,P087,Floor tiling,125,1,4,Clear,72.61,131.73
+W0781,P087,Firestopping,116,1,8,Clear,27.68,49.22
+W0782,P087,Firestopping,381,3,5,Restricted,158.53,184.55
+W0783,P087,Firestopping,624,2,6,Clear,187.02,240.77
+W0784,P088,Drywall,147,1,2,Occupied,78.5,323.27
+W0785,P088,Drywall,746,5,2,Occupied,649.84,1767.49
+W0786,P088,Drywall,206,1,6,Restricted,91.2,459.48
+W0787,P088,Floor tiling,693,5,7,Restricted,787.91,853.62
+W0788,P088,Floor tiling,433,1,3,Occupied,388.86,463.74
+W0789,P088,Floor tiling,681,2,4,Clear,489.86,746.09
+W0790,P088,Firestopping,154,5,7,Restricted,76.91,71.29
+W0791,P088,Firestopping,114,5,11,Restricted,44.8,54.66
+W0792,P088,Firestopping,431,2,9,Clear,119.57,192.97
+W0793,P089,Drywall,324,3,11,Occupied,222.16,805.92
+W0794,P089,Drywall,277,4,10,Restricted,152.02,637.89
+W0795,P089,Drywall,167,3,9,Occupied,124.2,380.7
+W0796,P089,Floor tiling,685,2,5,Occupied,505.25,742.21
+W0797,P089,Floor tiling,66,1,4,Clear,39.61,68.18
+W0798,P089,Floor tiling,441,5,6,Restricted,459.31,557.16
+W0799,P089,Firestopping,589,1,5,Clear,147.45,250.53
+W0800,P089,Firestopping,514,4,4,Restricted,237.42,233.46
+W0801,P089,Firestopping,602,2,6,Clear,178.19,257.4
+W0802,P090,Drywall,335,3,9,Restricted,234.67,773.64
+W0803,P090,Drywall,466,3,4,Occupied,402.71,1238.76
+W0804,P090,Drywall,431,5,8,Restricted,404.81,972.37
+W0805,P090,Floor tiling,822,3,12,Occupied,932.25,952.1
+W0806,P090,Floor tiling,752,1,5,Occupied,779.38,830.82
+W0807,P090,Floor tiling,240,4,11,Occupied,324.46,266.72
+W0808,P090,Firestopping,102,4,6,Restricted,58.05,47.67
+W0809,P090,Firestopping,397,3,6,Occupied,194.96,173.24
+W0810,P090,Firestopping,374,3,5,Clear,149.62,146.47
+W0811,P091,Drywall,574,3,7,Restricted,407.02,1231.87
+W0812,P091,Drywall,84,3,8,Clear,54.69,198.69
+W0813,P091,Drywall,678,2,11,Restricted,408.02,1508.16
+W0814,P091,Floor tiling,317,2,2,Restricted,272.81,352.78
+W0815,P091,Floor tiling,468,4,12,Restricted,481.2,536.41
+W0816,P091,Floor tiling,706,5,12,Restricted,947.96,821.49
+W0817,P091,Firestopping,241,5,4,Restricted,131.72,99.94
+W0818,P091,Firestopping,301,2,4,Occupied,142.18,124.82
+W0819,P091,Firestopping,192,1,11,Clear,62.33,78.26
+W0820,P092,Drywall,800,5,1,Occupied,702.7,2022.73
+W0821,P092,Drywall,64,1,2,Occupied,38.86,135.14
+W0822,P092,Drywall,201,5,1,Clear,149.5,526.79
+W0823,P092,Floor tiling,422,4,5,Clear,372.29,477.88
+W0824,P092,Floor tiling,114,4,1,Restricted,124.47,132.37
+W0825,P092,Floor tiling,683,5,10,Restricted,671.6,835.37
+W0826,P092,Firestopping,419,3,5,Restricted,160.01,168.82
+W0827,P092,Firestopping,387,5,3,Occupied,233.03,184.32
+W0828,P092,Firestopping,315,4,1,Occupied,155.36,156.54
+W0829,P093,Drywall,648,2,9,Occupied,399.05,1326.35
+W0830,P093,Drywall,209,3,8,Restricted,121.37,447.99
+W0831,P093,Drywall,144,4,10,Restricted,114.07,334.24
+W0832,P093,Floor tiling,357,5,7,Restricted,385.75,446.19
+W0833,P093,Floor tiling,40,1,7,Occupied,33.71,45.29
+W0834,P093,Floor tiling,442,3,4,Restricted,418.19,467.48
+W0835,P093,Firestopping,817,2,12,Restricted,285.25,329.78
+W0836,P093,Firestopping,785,5,3,Clear,330.66,362.95
+W0837,P093,Firestopping,480,4,11,Occupied,239.63,221.59
+W0838,P094,Drywall,590,1,12,Clear,244.14,1285.16
+W0839,P094,Drywall,433,1,12,Clear,159.55,931.6
+W0840,P094,Drywall,549,4,4,Occupied,515.0,1251.13
+W0841,P094,Floor tiling,698,1,3,Clear,450.26,760.15
+W0842,P094,Floor tiling,478,5,6,Clear,375.99,521.45
+W0843,P094,Floor tiling,382,3,12,Occupied,406.71,409.47
+W0844,P094,Firestopping,412,5,8,Restricted,172.56,186.57
+W0845,P094,Firestopping,267,2,1,Occupied,104.26,120.57
+W0846,P094,Firestopping,454,4,6,Restricted,235.64,203.81
+W0847,P095,Drywall,773,2,12,Clear,446.31,1735.41
+W0848,P095,Drywall,698,3,11,Clear,410.83,1514.04
+W0849,P095,Drywall,288,2,4,Occupied,197.66,657.8
+W0850,P095,Floor tiling,401,1,10,Restricted,345.81,455.63
+W0851,P095,Floor tiling,248,1,10,Restricted,188.79,284.88
+W0852,P095,Floor tiling,682,2,11,Occupied,661.55,837.44
+W0853,P095,Firestopping,689,4,10,Restricted,366.15,294.97
+W0854,P095,Firestopping,277,2,10,Restricted,99.83,124.31
+W0855,P095,Firestopping,110,3,11,Occupied,52.67,48.81
+W0856,P096,Drywall,254,1,1,Restricted,184.46,527.26
+W0857,P096,Drywall,666,1,7,Clear,297.68,1331.88
+W0858,P096,Drywall,244,2,5,Restricted,140.02,500.6
+W0859,P096,Floor tiling,52,5,11,Restricted,62.42,65.7
+W0860,P096,Floor tiling,326,1,11,Clear,206.17,357.68
+W0861,P096,Floor tiling,239,2,9,Restricted,198.38,267.32
+W0862,P096,Firestopping,316,3,10,Occupied,157.98,140.45
+W0863,P096,Firestopping,156,1,3,Clear,60.4,61.1
+W0864,P096,Firestopping,667,3,6,Restricted,262.56,306.1
+W0865,P097,Drywall,215,3,7,Restricted,149.97,497.2
+W0866,P097,Drywall,264,4,3,Restricted,222.87,602.49
+W0867,P097,Drywall,82,2,5,Clear,53.63,181.1
+W0868,P097,Floor tiling,240,5,3,Occupied,353.63,316.5
+W0869,P097,Floor tiling,290,5,1,Restricted,384.1,351.55
+W0870,P097,Floor tiling,168,2,3,Occupied,173.27,196.41
+W0871,P097,Firestopping,776,2,3,Clear,344.59,323.8
+W0872,P097,Firestopping,380,5,5,Clear,209.43,162.32
+W0873,P097,Firestopping,506,4,4,Clear,201.8,220.53
+W0874,P098,Drywall,790,3,4,Clear,481.12,1937.6
+W0875,P098,Drywall,41,1,12,Restricted,19.53,93.64
+W0876,P098,Drywall,657,1,8,Restricted,330.68,1504.75
+W0877,P098,Floor tiling,324,2,9,Clear,214.23,373.51
+W0878,P098,Floor tiling,678,3,3,Occupied,810.31,764.69
+W0879,P098,Floor tiling,520,1,6,Clear,310.51,568.59
+W0880,P098,Firestopping,840,4,7,Clear,368.0,362.55
+W0881,P098,Firestopping,235,4,10,Restricted,111.95,110.52
+W0882,P098,Firestopping,189,4,12,Occupied,107.46,83.45
+W0883,P099,Drywall,715,3,10,Occupied,515.57,1644.61
+W0884,P099,Drywall,798,3,7,Occupied,604.92,1960.48
+W0885,P099,Drywall,730,4,10,Occupied,564.55,1862.61
+W0886,P099,Floor tiling,820,1,10,Restricted,668.14,830.46
+W0887,P099,Floor tiling,799,4,7,Occupied,1176.63,956.74
+W0888,P099,Floor tiling,175,3,9,Occupied,207.21,211.01
+W0889,P099,Firestopping,685,3,3,Clear,280.24,318.3
+W0890,P099,Firestopping,734,1,9,Clear,244.17,302.93
+W0891,P099,Firestopping,242,3,3,Occupied,121.33,101.38
+W0892,P100,Drywall,551,3,5,Restricted,353.56,1268.89
+W0893,P100,Drywall,50,5,3,Clear,28.01,113.27
+W0894,P100,Drywall,367,1,4,Clear,184.61,741.69
+W0895,P100,Floor tiling,716,3,3,Restricted,693.41,819.02
+W0896,P100,Floor tiling,571,5,5,Occupied,725.24,660.64
+W0897,P100,Floor tiling,420,4,5,Restricted,514.76,504.99
+W0898,P100,Firestopping,696,4,2,Occupied,333.13,354.91
+W0899,P100,Firestopping,266,5,6,Clear,108.78,113.43
+W0900,P100,Firestopping,198,5,7,Clear,74.84,85.66
+W0901,P101,Drywall,219,1,1,Occupied,163.77,479.9
+W0902,P101,Drywall,164,3,8,Restricted,113.26,367.04
+W0903,P101,Drywall,671,1,1,Clear,345.71,1447.89
+W0904,P101,Floor tiling,207,2,1,Clear,183.64,223.84
+W0905,P101,Floor tiling,167,4,12,Clear,158.84,188.45
+W0906,P101,Floor tiling,687,5,7,Clear,700.76,807.69
+W0907,P101,Firestopping,89,5,6,Clear,41.32,45.25
+W0908,P101,Firestopping,266,4,10,Restricted,124.5,116.73
+W0909,P101,Firestopping,549,3,9,Restricted,213.06,223.91
+W0910,P102,Drywall,555,4,8,Restricted,515.61,1259.37
+W0911,P102,Drywall,498,3,4,Clear,248.33,1157.56
+W0912,P102,Drywall,839,1,10,Occupied,453.51,1914.48
+W0913,P102,Floor tiling,739,4,7,Restricted,719.41,812.43
+W0914,P102,Floor tiling,557,4,7,Clear,425.49,653.37
+W0915,P102,Floor tiling,450,2,12,Restricted,332.66,526.32
+W0916,P102,Firestopping,253,2,5,Occupied,107.57,114.97
+W0917,P102,Firestopping,392,1,1,Restricted,147.63,167.55
+W0918,P102,Firestopping,46,2,3,Occupied,16.71,20.63
+W0919,P103,Drywall,248,4,6,Clear,116.43,592.05
+W0920,P103,Drywall,340,5,2,Restricted,235.56,841.03
+W0921,P103,Drywall,850,1,12,Clear,306.15,1899.62
+W0922,P103,Floor tiling,56,3,11,Restricted,35.42,63.18
+W0923,P103,Floor tiling,618,3,12,Clear,436.29,682.19
+W0924,P103,Floor tiling,728,3,2,Occupied,626.23,861.45
+W0925,P103,Firestopping,577,5,12,Occupied,244.3,273.62
+W0926,P103,Firestopping,542,5,2,Restricted,252.19,256.65
+W0927,P103,Firestopping,195,4,9,Clear,70.25,82.42
+W0928,P104,Drywall,467,3,9,Occupied,309.32,1127.97
+W0929,P104,Drywall,699,5,4,Restricted,555.58,1626.0
+W0930,P104,Drywall,367,3,12,Restricted,228.51,835.61
+W0931,P104,Floor tiling,436,2,11,Occupied,478.96,493.14
+W0932,P104,Floor tiling,92,2,4,Restricted,78.28,104.78
+W0933,P104,Floor tiling,120,1,2,Occupied,105.37,125.49
+W0934,P104,Firestopping,230,3,9,Clear,95.61,98.43
+W0935,P104,Firestopping,403,2,4,Restricted,196.99,179.16
+W0936,P104,Firestopping,331,1,12,Clear,86.07,126.23
+W0937,P105,Drywall,184,2,3,Occupied,133.27,408.16
+W0938,P105,Drywall,113,1,6,Restricted,70.7,229.8
+W0939,P105,Drywall,817,1,1,Clear,433.83,1735.24
+W0940,P105,Floor tiling,521,4,2,Clear,544.34,619.49
+W0941,P105,Floor tiling,361,1,9,Occupied,288.96,379.29
+W0942,P105,Floor tiling,262,3,6,Restricted,224.64,302.17
+W0943,P105,Firestopping,168,4,12,Restricted,80.33,80.28
+W0944,P105,Firestopping,157,3,1,Restricted,70.01,68.95
+W0945,P105,Firestopping,204,4,6,Occupied,110.47,90.89
+W0946,P106,Drywall,210,2,1,Restricted,112.0,474.99
+W0947,P106,Drywall,148,3,1,Occupied,123.73,332.71
+W0948,P106,Drywall,480,3,9,Clear,254.1,982.68
+W0949,P106,Floor tiling,236,1,9,Clear,172.73,231.05
+W0950,P106,Floor tiling,147,1,8,Occupied,95.04,173.86
+W0951,P106,Floor tiling,374,2,4,Restricted,246.0,375.26
+W0952,P106,Firestopping,686,1,5,Clear,171.02,280.82
+W0953,P106,Firestopping,847,1,3,Occupied,290.72,345.64
+W0954,P106,Firestopping,245,3,8,Clear,84.34,108.22
+W0955,P107,Drywall,624,5,3,Restricted,492.13,1565.13
+W0956,P107,Drywall,295,2,12,Restricted,149.99,684.65
+W0957,P107,Drywall,568,4,11,Restricted,431.81,1317.12
+W0958,P107,Floor tiling,454,2,7,Occupied,371.12,534.26
+W0959,P107,Floor tiling,140,5,11,Restricted,157.06,152.64
+W0960,P107,Floor tiling,347,3,10,Occupied,275.02,450.96
+W0961,P107,Firestopping,149,3,4,Restricted,53.5,59.65
+W0962,P107,Firestopping,235,3,12,Clear,67.1,96.51
+W0963,P107,Firestopping,582,4,10,Clear,204.42,249.06
+W0964,P108,Drywall,384,5,6,Occupied,312.59,904.3
+W0965,P108,Drywall,404,3,3,Clear,255.22,895.13
+W0966,P108,Drywall,637,4,10,Occupied,553.56,1529.38
+W0967,P108,Floor tiling,366,4,8,Restricted,435.08,432.39
+W0968,P108,Floor tiling,700,3,6,Restricted,570.29,767.47
+W0969,P108,Floor tiling,795,3,3,Restricted,801.69,953.81
+W0970,P108,Firestopping,126,2,6,Restricted,44.23,53.14
+W0971,P108,Firestopping,58,4,2,Clear,23.41,27.79
+W0972,P108,Firestopping,644,4,7,Occupied,306.12,299.84
+W0973,P109,Drywall,302,1,8,Restricted,156.23,638.55
+W0974,P109,Drywall,596,3,8,Restricted,424.36,1364.74
+W0975,P109,Drywall,493,4,2,Occupied,516.41,1229.78
+W0976,P109,Floor tiling,617,3,7,Clear,542.52,672.83
+W0977,P109,Floor tiling,300,4,7,Restricted,336.01,328.55
+W0978,P109,Floor tiling,662,2,11,Occupied,547.35,733.22
+W0979,P109,Firestopping,297,3,10,Restricted,120.45,123.13
+W0980,P109,Firestopping,759,4,2,Clear,337.06,336.32
+W0981,P109,Firestopping,460,3,11,Restricted,182.03,195.32
+W0982,P110,Drywall,156,3,5,Clear,93.98,320.5
+W0983,P110,Drywall,655,4,3,Occupied,568.4,1580.57
+W0984,P110,Drywall,685,1,1,Restricted,484.77,1462.7
+W0985,P110,Floor tiling,88,1,2,Occupied,88.82,99.6
+W0986,P110,Floor tiling,839,2,6,Restricted,796.93,961.35
+W0987,P110,Floor tiling,622,3,1,Clear,607.19,721.88
+W0988,P110,Firestopping,590,3,3,Clear,236.17,256.26
+W0989,P110,Firestopping,466,5,4,Restricted,249.08,193.63
+W0990,P110,Firestopping,618,1,12,Restricted,213.42,274.7
+W0991,P111,Drywall,820,2,12,Clear,399.67,1713.71
+W0992,P111,Drywall,279,2,8,Restricted,162.85,603.34
+W0993,P111,Drywall,839,1,9,Occupied,459.97,1712.78
+W0994,P111,Floor tiling,143,3,12,Occupied,172.19,167.4
+W0995,P111,Floor tiling,694,1,1,Occupied,699.52,713.39
+W0996,P111,Floor tiling,440,5,7,Restricted,513.06,519.05
+W0997,P111,Firestopping,717,5,2,Clear,292.12,364.93
+W0998,P111,Firestopping,757,4,3,Clear,238.51,367.04
+W0999,P111,Firestopping,693,1,9,Occupied,275.85,304.74
+W1000,P112,Drywall,643,2,10,Occupied,392.41,1528.34
+W1001,P112,Drywall,251,1,7,Restricted,127.07,522.95
+W1002,P112,Drywall,314,1,3,Occupied,206.59,716.15
+W1003,P112,Floor tiling,289,1,9,Restricted,212.84,309.81
+W1004,P112,Floor tiling,499,5,9,Restricted,520.31,603.92
+W1005,P112,Floor tiling,372,2,9,Occupied,320.73,451.36
+W1006,P112,Firestopping,362,4,9,Clear,144.87,157.09
+W1007,P112,Firestopping,694,5,6,Restricted,365.41,313.18
+W1008,P112,Firestopping,836,5,2,Restricted,451.88,439.02
+W1009,P113,Drywall,253,2,1,Occupied,164.09,550.44
+W1010,P113,Drywall,198,2,2,Clear,97.12,449.68
+W1011,P113,Drywall,191,4,1,Occupied,129.83,445.37
+W1012,P113,Floor tiling,64,5,4,Restricted,61.92,77.3
+W1013,P113,Floor tiling,817,3,10,Occupied,671.2,975.62
+W1014,P113,Floor tiling,596,3,10,Restricted,447.96,655.2
+W1015,P113,Firestopping,683,4,11,Clear,230.17,302.89
+W1016,P113,Firestopping,211,5,11,Occupied,111.31,99.7
+W1017,P113,Firestopping,274,5,5,Clear,98.54,124.7
+W1018,P114,Drywall,773,5,12,Clear,632.08,1860.32
+W1019,P114,Drywall,199,1,4,Clear,87.83,439.34
+W1020,P114,Drywall,460,5,5,Restricted,325.91,990.71
+W1021,P114,Floor tiling,848,3,4,Occupied,715.14,1014.32
+W1022,P114,Floor tiling,191,5,4,Restricted,220.69,227.64
+W1023,P114,Floor tiling,357,3,3,Restricted,325.66,406.49
+W1024,P114,Firestopping,60,3,11,Occupied,26.35,26.84
+W1025,P114,Firestopping,400,4,6,Occupied,225.52,198.94
+W1026,P114,Firestopping,652,2,8,Occupied,287.47,331.86
+W1027,P115,Drywall,87,5,7,Clear,70.1,194.2
+W1028,P115,Drywall,87,2,12,Occupied,59.99,188.25
+W1029,P115,Drywall,122,5,6,Clear,86.38,283.24
+W1030,P115,Floor tiling,721,5,1,Occupied,1022.37,921.57
+W1031,P115,Floor tiling,454,1,2,Occupied,380.92,481.96
+W1032,P115,Floor tiling,501,2,12,Occupied,452.12,576.77
+W1033,P115,Firestopping,661,3,10,Restricted,303.84,286.09
+W1034,P115,Firestopping,188,3,1,Restricted,70.57,79.48
+W1035,P115,Firestopping,763,3,4,Occupied,386.11,367.36
+W1036,P116,Drywall,794,4,11,Occupied,595.07,1954.54
+W1037,P116,Drywall,673,3,6,Clear,336.87,1498.41
+W1038,P116,Drywall,753,1,5,Restricted,343.93,1538.29
+W1039,P116,Floor tiling,210,1,6,Occupied,178.48,229.67
+W1040,P116,Floor tiling,223,1,12,Restricted,150.67,231.18
+W1041,P116,Floor tiling,216,3,2,Occupied,235.12,246.95
+W1042,P116,Firestopping,457,1,10,Occupied,153.02,190.06
+W1043,P116,Firestopping,139,4,4,Restricted,62.61,58.09
+W1044,P116,Firestopping,483,3,8,Clear,164.76,210.13
+W1045,P117,Drywall,671,4,9,Restricted,482.66,1626.18
+W1046,P117,Drywall,55,5,8,Restricted,44.09,129.85
+W1047,P117,Drywall,785,4,2,Restricted,648.47,1703.3
+W1048,P117,Floor tiling,341,2,2,Restricted,304.64,382.59
+W1049,P117,Floor tiling,248,2,1,Occupied,272.3,275.94
+W1050,P117,Floor tiling,454,3,8,Clear,338.51,504.55
+W1051,P117,Firestopping,225,3,3,Restricted,85.81,96.62
+W1052,P117,Firestopping,152,5,4,Occupied,90.0,66.08
+W1053,P117,Firestopping,771,4,7,Clear,351.38,352.62
+W1054,P118,Drywall,321,2,6,Clear,163.3,687.32
+W1055,P118,Drywall,587,5,7,Clear,448.42,1345.42
+W1056,P118,Drywall,440,3,4,Restricted,305.1,952.19
+W1057,P118,Floor tiling,501,5,8,Restricted,619.18,591.54
+W1058,P118,Floor tiling,231,2,9,Clear,146.92,238.01
+W1059,P118,Floor tiling,611,5,9,Restricted,689.07,713.4
+W1060,P118,Firestopping,211,5,8,Clear,93.83,92.82
+W1061,P118,Firestopping,332,4,12,Occupied,195.49,155.94
+W1062,P118,Firestopping,788,2,1,Restricted,368.61,314.15
+W1063,P119,Drywall,570,5,3,Restricted,343.44,1314.59
+W1064,P119,Drywall,711,5,8,Occupied,489.8,1879.04
+W1065,P119,Drywall,681,4,4,Clear,358.09,1580.34
+W1066,P119,Floor tiling,669,4,7,Occupied,745.88,742.72
+W1067,P119,Floor tiling,465,4,2,Clear,437.94,526.37
+W1068,P119,Floor tiling,260,1,6,Clear,157.23,274.29
+W1069,P119,Firestopping,734,4,6,Occupied,306.22,337.14
+W1070,P119,Firestopping,541,3,5,Occupied,254.64,242.45
+W1071,P119,Firestopping,373,1,4,Occupied,134.12,159.55
+W1072,P120,Drywall,519,1,3,Clear,233.46,1045.81
+W1073,P120,Drywall,540,4,12,Clear,312.55,1230.17
+W1074,P120,Drywall,817,4,12,Occupied,640.01,2001.91
+W1075,P120,Floor tiling,78,4,12,Occupied,69.33,96.28
+W1076,P120,Floor tiling,586,4,8,Clear,420.2,621.09
+W1077,P120,Floor tiling,446,3,2,Clear,342.33,501.9
+W1078,P120,Firestopping,121,2,12,Clear,31.32,52.2
+W1079,P120,Firestopping,594,3,2,Restricted,223.9,236.12
+W1080,P120,Firestopping,207,2,2,Occupied,78.48,86.63
+W1081,P121,Drywall,594,3,9,Restricted,340.13,1323.43
+W1082,P121,Drywall,243,3,9,Restricted,159.39,611.79
+W1083,P121,Drywall,59,5,3,Clear,37.88,143.46
+W1084,P121,Floor tiling,262,3,8,Occupied,283.67,297.48
+W1085,P121,Floor tiling,652,5,7,Restricted,734.48,765.84
+W1086,P121,Floor tiling,286,4,5,Restricted,315.77,321.89
+W1087,P121,Firestopping,728,5,1,Occupied,409.74,366.4
+W1088,P121,Firestopping,436,4,10,Occupied,241.74,204.25
+W1089,P121,Firestopping,729,3,10,Clear,263.57,314.0
+W1090,P122,Drywall,730,2,11,Restricted,372.54,1636.37
+W1091,P122,Drywall,367,2,2,Occupied,231.25,802.2
+W1092,P122,Drywall,782,2,1,Restricted,449.7,1682.89
+W1093,P122,Floor tiling,561,5,5,Restricted,610.68,625.07
+W1094,P122,Floor tiling,800,5,11,Clear,787.65,899.84
+W1095,P122,Floor tiling,164,5,6,Clear,137.77,182.68
+W1096,P122,Firestopping,696,2,7,Clear,219.97,306.45
+W1097,P122,Firestopping,491,3,8,Restricted,212.91,223.06
+W1098,P122,Firestopping,650,4,12,Occupied,280.38,285.32
+W1099,P123,Drywall,198,2,4,Clear,90.75,418.93
+W1100,P123,Drywall,402,4,8,Occupied,374.38,991.4
+W1101,P123,Drywall,83,1,3,Occupied,43.83,182.98
+W1102,P123,Floor tiling,219,1,6,Restricted,166.36,225.52
+W1103,P123,Floor tiling,71,4,12,Clear,60.14,74.05
+W1104,P123,Floor tiling,214,2,11,Restricted,168.5,210.35
+W1105,P123,Firestopping,690,4,11,Restricted,294.58,323.68
+W1106,P123,Firestopping,755,3,2,Clear,292.91,348.71
+W1107,P123,Firestopping,596,1,1,Restricted,237.3,257.58
+W1108,P124,Drywall,357,5,9,Clear,221.51,794.56
+W1109,P124,Drywall,845,1,11,Clear,356.87,1770.7
+W1110,P124,Drywall,71,1,5,Clear,31.72,150.99
+W1111,P124,Floor tiling,317,4,5,Occupied,343.15,386.23
+W1112,P124,Floor tiling,381,5,10,Occupied,379.42,417.16
+W1113,P124,Floor tiling,384,4,10,Occupied,380.82,475.58
+W1114,P124,Firestopping,380,3,3,Restricted,136.4,170.0
+W1115,P124,Firestopping,427,5,12,Restricted,161.4,192.02
+W1116,P124,Firestopping,723,2,10,Clear,209.67,296.69
+W1117,P125,Drywall,320,3,3,Clear,184.59,712.07
+W1118,P125,Drywall,536,1,3,Occupied,368.52,1184.42
+W1119,P125,Drywall,319,2,2,Restricted,200.49,707.45
+W1120,P125,Floor tiling,402,5,8,Occupied,449.64,481.74
+W1121,P125,Floor tiling,96,2,4,Clear,69.59,100.53
+W1122,P125,Floor tiling,530,3,11,Clear,315.73,560.49
+W1123,P125,Firestopping,318,2,9,Occupied,118.07,139.44
+W1124,P125,Firestopping,592,2,8,Restricted,264.56,257.58
+W1125,P125,Firestopping,209,2,4,Restricted,74.92,85.3
+W1126,P126,Drywall,360,5,12,Clear,176.21,839.9
+W1127,P126,Drywall,63,2,3,Restricted,29.29,135.62
+W1128,P126,Drywall,424,3,8,Occupied,235.96,1020.53
+W1129,P126,Floor tiling,301,3,11,Restricted,205.42,341.29
+W1130,P126,Floor tiling,170,3,9,Clear,110.24,180.25
+W1131,P126,Floor tiling,638,2,7,Occupied,474.53,732.19
+W1132,P126,Firestopping,565,1,1,Restricted,187.93,229.15
+W1133,P126,Firestopping,436,3,6,Clear,127.75,190.67
+W1134,P126,Firestopping,487,2,8,Occupied,185.02,226.88
+W1135,P127,Drywall,824,1,4,Occupied,571.32,1781.1
+W1136,P127,Drywall,647,3,6,Occupied,531.44,1588.41
+W1137,P127,Drywall,53,3,4,Clear,31.62,110.61
+W1138,P127,Floor tiling,187,4,11,Restricted,210.39,211.69
+W1139,P127,Floor tiling,654,3,1,Clear,592.48,676.31
+W1140,P127,Floor tiling,415,1,5,Occupied,452.04,467.98
+W1141,P127,Firestopping,522,1,7,Clear,171.1,215.03
+W1142,P127,Firestopping,592,4,6,Clear,291.12,258.68
+W1143,P127,Firestopping,52,5,7,Occupied,27.36,24.78
+W1144,P128,Drywall,344,4,12,Restricted,259.71,765.27
+W1145,P128,Drywall,829,3,11,Occupied,565.38,2015.95
+W1146,P128,Drywall,120,2,1,Occupied,108.44,281.93
+W1147,P128,Floor tiling,588,5,11,Clear,571.72,603.25
+W1148,P128,Floor tiling,706,1,1,Occupied,686.34,794.49
+W1149,P128,Floor tiling,600,3,4,Restricted,514.25,692.17
+W1150,P128,Firestopping,136,4,6,Clear,53.73,65.71
+W1151,P128,Firestopping,340,4,1,Occupied,205.11,158.0
+W1152,P128,Firestopping,145,5,7,Restricted,77.25,65.76
+W1153,P129,Drywall,266,1,11,Clear,120.81,573.57
+W1154,P129,Drywall,260,5,2,Restricted,182.53,667.43
+W1155,P129,Drywall,277,5,8,Restricted,189.63,708.66
+W1156,P129,Floor tiling,391,2,8,Occupied,380.4,426.43
+W1157,P129,Floor tiling,461,3,9,Clear,470.12,516.99
+W1158,P129,Floor tiling,354,5,8,Occupied,443.65,413.72
+W1159,P129,Firestopping,528,1,11,Occupied,226.95,228.46
+W1160,P129,Firestopping,128,4,12,Clear,45.94,57.58
+W1161,P129,Firestopping,222,3,4,Occupied,90.58,94.16
+W1162,P130,Drywall,545,5,9,Occupied,558.36,1270.11
+W1163,P130,Drywall,762,1,11,Occupied,410.32,1583.64
+W1164,P130,Drywall,316,5,7,Clear,233.62,672.61
+W1165,P130,Floor tiling,688,1,3,Restricted,573.09,783.91
+W1166,P130,Floor tiling,747,2,1,Occupied,881.22,834.71
+W1167,P130,Floor tiling,122,3,12,Restricted,117.53,142.13
+W1168,P130,Firestopping,504,5,8,Restricted,255.94,217.94
+W1169,P130,Firestopping,572,3,4,Occupied,257.34,256.54
+W1170,P130,Firestopping,740,4,8,Occupied,401.98,340.03
+W1171,P131,Drywall,164,5,9,Occupied,121.62,373.22
+W1172,P131,Drywall,552,2,1,Clear,305.06,1149.69
+W1173,P131,Drywall,522,3,10,Clear,221.24,1131.86
+W1174,P131,Floor tiling,522,4,9,Restricted,389.46,556.69
+W1175,P131,Floor tiling,224,5,12,Restricted,171.59,258.19
+W1176,P131,Floor tiling,224,3,3,Clear,167.69,252.36
+W1177,P131,Firestopping,332,4,2,Clear,94.6,144.39
+W1178,P131,Firestopping,434,2,1,Clear,143.37,185.65
+W1179,P131,Firestopping,340,4,8,Restricted,126.33,151.14
+W1180,P132,Drywall,785,3,5,Restricted,651.78,1655.62
+W1181,P132,Drywall,662,5,4,Occupied,665.89,1491.86
+W1182,P132,Drywall,567,2,10,Clear,345.19,1165.9
+W1183,P132,Floor tiling,528,4,7,Clear,504.94,659.45
+W1184,P132,Floor tiling,408,1,5,Occupied,410.28,427.26
+W1185,P132,Floor tiling,576,3,4,Clear,515.07,664.7
+W1186,P132,Firestopping,848,2,7,Restricted,321.03,353.85
+W1187,P132,Firestopping,252,4,8,Clear,108.28,112.28
+W1188,P132,Firestopping,570,4,9,Restricted,366.29,253.71
+W1189,P133,Drywall,230,1,3,Occupied,137.13,488.09
+W1190,P133,Drywall,628,5,7,Occupied,645.88,1541.85
+W1191,P133,Drywall,434,3,12,Restricted,279.23,978.88
+W1192,P133,Floor tiling,721,2,8,Clear,603.38,806.01
+W1193,P133,Floor tiling,534,4,8,Restricted,581.68,600.32
+W1194,P133,Floor tiling,60,1,1,Occupied,53.53,70.47
+W1195,P133,Firestopping,465,2,11,Occupied,193.49,206.89
+W1196,P133,Firestopping,194,1,3,Clear,67.29,79.29
+W1197,P133,Firestopping,162,3,3,Clear,69.61,72.88
+W1198,P134,Drywall,559,5,10,Clear,425.84,1234.26
+W1199,P134,Drywall,665,1,7,Occupied,421.98,1423.12
+W1200,P134,Drywall,610,3,12,Restricted,443.26,1316.53
+W1201,P134,Floor tiling,627,1,11,Clear,437.16,637.42
+W1202,P134,Floor tiling,270,3,12,Restricted,295.88,311.89
+W1203,P134,Floor tiling,235,3,5,Clear,232.94,250.46
+W1204,P134,Firestopping,804,3,8,Occupied,430.66,396.87
+W1205,P134,Firestopping,425,1,2,Restricted,181.12,170.18
+W1206,P134,Firestopping,375,3,6,Restricted,168.84,160.7
+W1207,P135,Drywall,375,5,5,Occupied,321.49,921.99
+W1208,P135,Drywall,800,1,10,Occupied,522.51,1559.71
+W1209,P135,Drywall,318,1,7,Clear,148.88,679.81
+W1210,P135,Floor tiling,599,5,11,Clear,580.55,701.5
+W1211,P135,Floor tiling,496,5,8,Occupied,528.51,617.61
+W1212,P135,Floor tiling,709,5,4,Restricted,783.03,876.72
+W1213,P135,Firestopping,453,3,8,Occupied,188.43,197.65
+W1214,P135,Firestopping,650,1,12,Clear,178.56,272.86
+W1215,P135,Firestopping,527,3,7,Occupied,227.08,233.88
+W1216,P136,Drywall,686,3,7,Clear,306.48,1396.26
+W1217,P136,Drywall,673,5,7,Occupied,568.72,1687.86
+W1218,P136,Drywall,574,2,4,Restricted,378.36,1282.28
+W1219,P136,Floor tiling,229,1,11,Clear,129.22,228.31
+W1220,P136,Floor tiling,71,3,7,Clear,58.42,77.15
+W1221,P136,Floor tiling,301,5,1,Occupied,292.65,382.11
+W1222,P136,Firestopping,664,2,1,Restricted,215.68,299.14
+W1223,P136,Firestopping,567,2,2,Clear,185.06,246.76
+W1224,P136,Firestopping,467,3,4,Restricted,165.16,189.92
+W1225,P137,Drywall,801,5,5,Restricted,540.97,1718.45
+W1226,P137,Drywall,566,2,9,Clear,255.84,1154.51
+W1227,P137,Drywall,140,5,8,Occupied,126.35,341.26
+W1228,P137,Floor tiling,718,5,1,Clear,745.78,871.92
+W1229,P137,Floor tiling,195,5,7,Restricted,221.3,232.68
+W1230,P137,Floor tiling,573,2,9,Restricted,416.15,629.6
+W1231,P137,Firestopping,84,4,7,Restricted,32.29,39.22
+W1232,P137,Firestopping,765,2,9,Occupied,294.03,335.34
+W1233,P137,Firestopping,139,1,12,Occupied,57.97,59.71
+W1234,P138,Drywall,845,2,9,Clear,407.45,1728.68
+W1235,P138,Drywall,340,1,8,Clear,155.83,731.71
+W1236,P138,Drywall,165,1,9,Clear,71.42,322.4
+W1237,P138,Floor tiling,154,5,10,Occupied,202.2,177.16
+W1238,P138,Floor tiling,236,2,8,Clear,168.23,267.3
+W1239,P138,Floor tiling,441,1,5,Restricted,309.61,458.84
+W1240,P138,Firestopping,387,3,10,Restricted,153.52,169.81
+W1241,P138,Firestopping,329,1,2,Clear,103.57,131.79
+W1242,P138,Firestopping,206,3,4,Restricted,84.11,90.28
+W1243,P139,Drywall,189,4,6,Restricted,168.51,422.33
+W1244,P139,Drywall,498,1,4,Occupied,322.18,1082.17
+W1245,P139,Drywall,251,1,7,Restricted,189.19,550.12
+W1246,P139,Floor tiling,203,1,6,Restricted,188.62,210.65
+W1247,P139,Floor tiling,90,3,10,Restricted,83.08,99.86
+W1248,P139,Floor tiling,750,5,6,Restricted,1067.31,870.46
+W1249,P139,Firestopping,197,3,2,Occupied,83.04,86.7
+W1250,P139,Firestopping,758,4,4,Occupied,485.45,374.72
+W1251,P139,Firestopping,745,3,12,Restricted,309.24,351.15
+W1252,P140,Drywall,838,4,12,Restricted,700.7,1858.47
+W1253,P140,Drywall,499,4,10,Occupied,400.55,1073.96
+W1254,P140,Drywall,185,2,12,Clear,117.27,398.76
+W1255,P140,Floor tiling,532,3,11,Clear,365.67,560.17
+W1256,P140,Floor tiling,553,3,7,Occupied,616.29,642.9
+W1257,P140,Floor tiling,841,3,4,Occupied,1094.27,973.47
+W1258,P140,Firestopping,716,1,9,Restricted,214.89,289.8
+W1259,P140,Firestopping,468,2,2,Clear,174.89,222.68
+W1260,P140,Firestopping,820,1,12,Clear,270.7,332.32
+W1261,P141,Drywall,557,1,5,Restricted,281.9,1225.75
+W1262,P141,Drywall,72,4,4,Restricted,50.96,157.56
+W1263,P141,Drywall,110,2,1,Restricted,67.88,236.73
+W1264,P141,Floor tiling,157,2,12,Occupied,108.4,177.12
+W1265,P141,Floor tiling,395,2,9,Clear,244.92,401.38
+W1266,P141,Floor tiling,240,2,10,Clear,145.85,253.94
+W1267,P141,Firestopping,603,2,4,Occupied,213.06,279.56
+W1268,P141,Firestopping,315,4,7,Occupied,164.14,132.66
+W1269,P141,Firestopping,281,4,9,Clear,107.75,124.9
+W1270,P142,Drywall,470,4,8,Restricted,341.86,1127.42
+W1271,P142,Drywall,549,3,4,Restricted,432.4,1202.47
+W1272,P142,Drywall,376,4,1,Clear,267.79,856.4
+W1273,P142,Floor tiling,430,5,6,Occupied,494.47,544.39
+W1274,P142,Floor tiling,75,5,1,Clear,79.03,105.46
+W1275,P142,Floor tiling,519,3,1,Restricted,474.28,587.46
+W1276,P142,Firestopping,636,4,2,Clear,303.11,301.63
+W1277,P142,Firestopping,695,4,11,Occupied,315.49,299.21
+W1278,P142,Firestopping,84,4,8,Clear,35.06,37.52
+W1279,P143,Drywall,794,3,5,Occupied,419.7,1899.06
+W1280,P143,Drywall,833,4,5,Clear,525.43,1819.82
+W1281,P143,Drywall,293,1,1,Restricted,136.36,631.95
+W1282,P143,Floor tiling,592,4,2,Clear,605.62,656.68
+W1283,P143,Floor tiling,488,1,2,Occupied,441.91,550.43
+W1284,P143,Floor tiling,223,1,10,Occupied,156.96,258.75
+W1285,P143,Firestopping,308,2,6,Restricted,94.9,133.71
+W1286,P143,Firestopping,65,1,5,Occupied,26.44,26.96
+W1287,P143,Firestopping,352,1,1,Occupied,144.35,145.83
+W1288,P144,Drywall,564,5,2,Restricted,547.47,1510.2
+W1289,P144,Drywall,697,4,4,Restricted,608.75,1660.33
+W1290,P144,Drywall,450,5,6,Clear,311.98,1026.95
+W1291,P144,Floor tiling,99,1,5,Occupied,91.72,116.97
+W1292,P144,Floor tiling,269,5,6,Clear,267.99,291.54
+W1293,P144,Floor tiling,636,3,8,Restricted,561.63,778.0
+W1294,P144,Firestopping,456,4,11,Clear,182.75,204.25
+W1295,P144,Firestopping,183,1,1,Restricted,73.29,82.34
+W1296,P144,Firestopping,559,4,8,Clear,232.61,254.18
+W1297,P145,Drywall,84,1,10,Restricted,47.95,164.53
+W1298,P145,Drywall,154,2,8,Restricted,85.18,361.2
+W1299,P145,Drywall,91,5,9,Clear,60.66,212.15
+W1300,P145,Floor tiling,144,3,7,Restricted,135.11,163.67
+W1301,P145,Floor tiling,850,2,5,Occupied,846.24,950.58
+W1302,P145,Floor tiling,336,4,11,Occupied,423.3,437.69
+W1303,P145,Firestopping,156,3,4,Occupied,93.03,68.46
+W1304,P145,Firestopping,577,3,11,Restricted,291.71,261.44
+W1305,P145,Firestopping,243,2,1,Restricted,103.42,104.25
+W1306,P146,Drywall,418,4,5,Occupied,426.43,975.56
+W1307,P146,Drywall,426,3,11,Occupied,351.87,956.34
+W1308,P146,Drywall,580,3,2,Restricted,482.95,1375.82
+W1309,P146,Floor tiling,205,5,8,Clear,183.09,235.13
+W1310,P146,Floor tiling,541,3,8,Restricted,430.62,592.54
+W1311,P146,Floor tiling,82,2,11,Occupied,81.82,98.57
+W1312,P146,Firestopping,631,2,6,Occupied,268.28,286.49
+W1313,P146,Firestopping,375,5,5,Occupied,228.45,185.98
+W1314,P146,Firestopping,429,2,9,Clear,130.44,182.48
+W1315,P147,Drywall,525,1,7,Restricted,348.53,1045.8
+W1316,P147,Drywall,275,4,9,Clear,176.69,585.0
+W1317,P147,Drywall,408,2,5,Restricted,257.93,895.52
+W1318,P147,Floor tiling,182,5,4,Restricted,215.36,217.8
+W1319,P147,Floor tiling,309,2,12,Clear,203.86,338.21
+W1320,P147,Floor tiling,335,5,12,Occupied,405.72,397.09
+W1321,P147,Firestopping,240,4,3,Restricted,134.41,115.17
+W1322,P147,Firestopping,753,4,7,Restricted,424.23,336.96
+W1323,P147,Firestopping,739,1,12,Restricted,225.59,307.74
+W1324,P148,Drywall,481,2,8,Clear,268.36,1113.23
+W1325,P148,Drywall,403,5,3,Restricted,412.05,915.23
+W1326,P148,Drywall,803,4,5,Restricted,784.31,1899.54
+W1327,P148,Floor tiling,506,1,11,Restricted,437.51,524.16
+W1328,P148,Floor tiling,67,3,3,Restricted,84.33,77.46
+W1329,P148,Floor tiling,373,1,4,Occupied,364.21,424.05
+W1330,P148,Firestopping,388,3,1,Clear,167.14,158.97
+W1331,P148,Firestopping,278,4,8,Clear,114.24,125.15
+W1332,P148,Firestopping,790,4,6,Restricted,510.82,367.48
+W1333,P149,Drywall,717,5,1,Restricted,678.18,1750.03
+W1334,P149,Drywall,399,1,8,Occupied,257.27,911.53
+W1335,P149,Drywall,48,4,10,Clear,34.95,111.39
+W1336,P149,Floor tiling,87,4,3,Occupied,95.6,103.47
+W1337,P149,Floor tiling,381,3,9,Restricted,347.38,423.25
+W1338,P149,Floor tiling,252,1,7,Clear,194.94,269.91
+W1339,P149,Firestopping,357,1,5,Clear,138.19,135.0
+W1340,P149,Firestopping,545,5,1,Occupied,362.88,268.95
+W1341,P149,Firestopping,392,1,6,Occupied,154.85,173.31
+W1342,P150,Drywall,613,5,10,Occupied,545.45,1393.04
+W1343,P150,Drywall,641,3,7,Clear,365.37,1402.96
+W1344,P150,Drywall,76,2,12,Occupied,50.2,173.0
+W1345,P150,Floor tiling,325,4,9,Occupied,357.85,351.5
+W1346,P150,Floor tiling,595,2,8,Restricted,509.7,671.34
+W1347,P150,Floor tiling,510,1,12,Restricted,385.14,595.1
+W1348,P150,Firestopping,720,5,7,Restricted,396.08,315.91
+W1349,P150,Firestopping,732,3,10,Clear,281.41,303.29
+W1350,P150,Firestopping,821,4,2,Occupied,482.88,404.04
+W1351,P151,Drywall,473,1,9,Clear,244.11,1005.97
+W1352,P151,Drywall,276,4,11,Restricted,191.97,676.31
+W1353,P151,Drywall,83,5,1,Occupied,71.81,218.27
+W1354,P151,Floor tiling,655,5,11,Restricted,691.67,820.86
+W1355,P151,Floor tiling,720,3,10,Occupied,590.06,809.13
+W1356,P151,Floor tiling,486,4,2,Restricted,509.53,633.67
+W1357,P151,Firestopping,200,1,2,Occupied,73.14,83.61
+W1358,P151,Firestopping,121,2,1,Occupied,44.87,53.32
+W1359,P151,Firestopping,760,4,8,Occupied,364.26,357.18
+W1360,P152,Drywall,521,5,2,Occupied,501.53,1298.19
+W1361,P152,Drywall,436,5,11,Restricted,376.15,1047.02
+W1362,P152,Drywall,176,2,3,Occupied,118.23,399.47
+W1363,P152,Floor tiling,288,5,5,Occupied,400.2,341.11
+W1364,P152,Floor tiling,798,5,5,Occupied,1092.34,958.07
+W1365,P152,Floor tiling,654,2,4,Occupied,624.47,761.68
+W1366,P152,Firestopping,303,4,3,Clear,132.36,128.58
+W1367,P152,Firestopping,54,1,9,Clear,16.44,17.96
+W1368,P152,Firestopping,595,3,12,Restricted,193.37,279.09
+W1369,P153,Drywall,645,1,11,Occupied,458.8,1498.06
+W1370,P153,Drywall,236,2,1,Occupied,188.5,490.37
+W1371,P153,Drywall,614,5,2,Restricted,659.38,1386.18
+W1372,P153,Floor tiling,847,1,11,Restricted,616.89,918.59
+W1373,P153,Floor tiling,237,5,10,Occupied,352.54,297.53
+W1374,P153,Floor tiling,698,1,9,Restricted,494.21,744.28
+W1375,P153,Firestopping,147,1,8,Restricted,59.3,61.99
+W1376,P153,Firestopping,461,3,5,Occupied,259.96,206.48
+W1377,P153,Firestopping,375,4,7,Restricted,191.19,172.21
+W1378,P154,Drywall,337,1,5,Occupied,188.39,732.31
+W1379,P154,Drywall,562,4,7,Occupied,457.17,1344.39
+W1380,P154,Drywall,241,2,6,Clear,141.88,506.62
+W1381,P154,Floor tiling,449,4,4,Occupied,424.41,574.69
+W1382,P154,Floor tiling,407,2,6,Clear,255.22,476.49
+W1383,P154,Floor tiling,319,3,7,Occupied,342.91,383.6
+W1384,P154,Firestopping,707,2,5,Restricted,239.68,294.08
+W1385,P154,Firestopping,777,5,11,Restricted,415.88,366.43
+W1386,P154,Firestopping,261,2,12,Clear,79.72,113.58
+W1387,P155,Drywall,414,4,12,Occupied,247.67,997.12
+W1388,P155,Drywall,217,4,12,Occupied,173.33,513.53
+W1389,P155,Drywall,740,3,1,Restricted,554.71,1678.6
+W1390,P155,Floor tiling,705,3,7,Occupied,956.63,828.63
+W1391,P155,Floor tiling,244,2,8,Occupied,210.94,292.94
+W1392,P155,Floor tiling,635,2,10,Restricted,514.64,749.44
+W1393,P155,Firestopping,620,4,8,Restricted,246.72,283.83
+W1394,P155,Firestopping,274,1,2,Clear,98.43,114.95
+W1395,P155,Firestopping,427,1,9,Occupied,171.84,187.45
+W1396,P156,Drywall,617,5,5,Restricted,495.87,1448.18
+W1397,P156,Drywall,428,1,9,Occupied,300.96,993.96
+W1398,P156,Drywall,727,3,4,Restricted,456.76,1624.03
+W1399,P156,Floor tiling,607,4,4,Clear,721.14,705.86
+W1400,P156,Floor tiling,819,1,3,Occupied,738.94,916.91
+W1401,P156,Floor tiling,674,4,10,Restricted,745.84,789.91
+W1402,P156,Firestopping,150,4,7,Clear,60.94,68.88
+W1403,P156,Firestopping,500,1,7,Restricted,179.8,210.14
+W1404,P156,Firestopping,492,3,8,Occupied,222.96,206.52
+W1405,P157,Drywall,277,4,1,Clear,192.18,625.94
+W1406,P157,Drywall,645,3,3,Restricted,449.59,1454.95
+W1407,P157,Drywall,704,2,1,Clear,359.28,1532.23
+W1408,P157,Floor tiling,844,3,3,Clear,675.74,901.73
+W1409,P157,Floor tiling,256,3,5,Restricted,190.11,300.37
+W1410,P157,Floor tiling,571,4,8,Occupied,605.71,653.25
+W1411,P157,Firestopping,159,3,4,Clear,49.75,73.81
+W1412,P157,Firestopping,86,4,8,Occupied,46.49,40.99
+W1413,P157,Firestopping,321,5,1,Restricted,167.14,157.17
+W1414,P158,Drywall,381,4,4,Clear,246.19,848.05
+W1415,P158,Drywall,837,3,2,Clear,566.56,2056.16
+W1416,P158,Drywall,100,4,2,Clear,59.51,237.66
+W1417,P158,Floor tiling,281,2,5,Clear,205.67,277.39
+W1418,P158,Floor tiling,185,5,9,Clear,172.51,201.4
+W1419,P158,Floor tiling,717,1,1,Restricted,629.52,792.99
+W1420,P158,Firestopping,244,5,8,Restricted,139.07,119.54
+W1421,P158,Firestopping,502,1,5,Restricted,192.9,219.72
+W1422,P158,Firestopping,564,1,6,Occupied,201.49,238.88
+W1423,P159,Drywall,503,4,7,Occupied,491.56,1257.17
+W1424,P159,Drywall,701,3,6,Clear,405.86,1570.62
+W1425,P159,Drywall,136,3,1,Clear,90.5,316.48
+W1426,P159,Floor tiling,444,2,10,Clear,347.22,534.91
+W1427,P159,Floor tiling,735,5,1,Clear,712.77,939.06
+W1428,P159,Floor tiling,547,5,2,Restricted,779.88,717.95
+W1429,P159,Firestopping,707,3,12,Restricted,293.42,308.88
+W1430,P159,Firestopping,764,1,11,Clear,248.1,338.43
+W1431,P159,Firestopping,746,3,12,Clear,302.97,343.39
+W1432,P160,Drywall,782,5,5,Occupied,778.81,1943.23
+W1433,P160,Drywall,639,2,10,Restricted,439.11,1408.34
+W1434,P160,Drywall,648,4,10,Occupied,576.82,1522.9
+W1435,P160,Floor tiling,710,2,7,Clear,572.54,767.98
+W1436,P160,Floor tiling,621,3,2,Restricted,775.41,759.54
+W1437,P160,Floor tiling,253,1,5,Clear,189.57,272.52
+W1438,P160,Firestopping,232,5,2,Occupied,157.39,116.45
+W1439,P160,Firestopping,268,1,12,Restricted,119.78,126.27
+W1440,P160,Firestopping,289,3,10,Clear,105.32,122.63
+W1441,P161,Drywall,784,3,1,Clear,488.06,1700.06
+W1442,P161,Drywall,188,4,8,Restricted,131.04,412.35
+W1443,P161,Drywall,330,1,3,Clear,177.48,633.2
+W1444,P161,Floor tiling,66,5,2,Occupied,67.22,89.01
+W1445,P161,Floor tiling,689,5,5,Clear,615.35,838.48
+W1446,P161,Floor tiling,631,1,8,Clear,452.38,611.85
+W1447,P161,Firestopping,532,1,7,Clear,163.09,206.95
+W1448,P161,Firestopping,557,4,3,Restricted,324.7,256.77
+W1449,P161,Firestopping,725,5,12,Clear,305.8,353.36
+W1450,P162,Drywall,540,1,7,Restricted,344.57,1240.58
+W1451,P162,Drywall,492,3,1,Occupied,435.79,1135.59
+W1452,P162,Drywall,472,5,6,Clear,351.48,1058.55
+W1453,P162,Floor tiling,147,4,3,Restricted,174.14,191.63
+W1454,P162,Floor tiling,452,2,12,Clear,406.99,436.27
+W1455,P162,Floor tiling,123,2,4,Restricted,115.86,137.6
+W1456,P162,Firestopping,263,2,11,Clear,109.08,110.56
+W1457,P162,Firestopping,744,1,2,Restricted,275.6,313.43
+W1458,P162,Firestopping,674,1,6,Restricted,235.73,283.96
+W1459,P163,Drywall,667,4,12,Occupied,608.09,1509.31
+W1460,P163,Drywall,634,1,5,Occupied,425.92,1298.68
+W1461,P163,Drywall,269,3,6,Restricted,181.26,582.82
+W1462,P163,Floor tiling,74,1,9,Clear,43.18,81.66
+W1463,P163,Floor tiling,495,2,11,Occupied,397.52,560.66
+W1464,P163,Floor tiling,569,1,9,Restricted,467.68,618.34
+W1465,P163,Firestopping,835,4,6,Occupied,373.08,390.41
+W1466,P163,Firestopping,385,3,5,Occupied,189.82,170.85
+W1467,P163,Firestopping,341,5,7,Restricted,194.76,150.96
+W1468,P164,Drywall,57,4,2,Clear,36.8,126.32
+W1469,P164,Drywall,78,5,3,Clear,65.75,183.4
+W1470,P164,Drywall,664,1,2,Restricted,404.38,1398.73
+W1471,P164,Floor tiling,833,3,12,Occupied,898.35,1001.05
+W1472,P164,Floor tiling,273,1,11,Occupied,252.04,319.25
+W1473,P164,Floor tiling,789,1,2,Occupied,821.56,898.01
+W1474,P164,Firestopping,772,2,4,Clear,315.37,331.56
+W1475,P164,Firestopping,345,1,7,Restricted,119.29,135.51
+W1476,P164,Firestopping,263,3,1,Clear,122.02,99.77
+W1477,P165,Drywall,433,2,6,Restricted,232.52,862.26
+W1478,P165,Drywall,391,5,10,Occupied,296.46,890.05
+W1479,P165,Drywall,223,4,6,Occupied,216.49,511.88
+W1480,P165,Floor tiling,582,5,8,Clear,513.97,660.02
+W1481,P165,Floor tiling,183,1,3,Restricted,158.69,190.7
+W1482,P165,Floor tiling,113,2,8,Clear,78.87,118.11
+W1483,P165,Firestopping,347,3,6,Clear,127.73,149.09
+W1484,P165,Firestopping,329,5,8,Occupied,201.27,149.95
+W1485,P165,Firestopping,129,1,11,Restricted,43.38,52.13
+W1486,P166,Drywall,340,5,3,Clear,213.5,801.24
+W1487,P166,Drywall,176,1,10,Restricted,104.14,393.89
+W1488,P166,Drywall,704,1,1,Clear,339.7,1519.96
+W1489,P166,Floor tiling,573,4,3,Occupied,735.88,709.0
+W1490,P166,Floor tiling,604,2,10,Restricted,544.92,627.3
+W1491,P166,Floor tiling,198,3,10,Restricted,159.7,204.94
+W1492,P166,Firestopping,341,5,7,Occupied,229.25,163.14
+W1493,P166,Firestopping,809,5,8,Clear,378.5,354.59
+W1494,P166,Firestopping,798,4,10,Clear,253.26,369.35
+W1495,P167,Drywall,445,4,2,Restricted,325.51,1064.78
+W1496,P167,Drywall,625,3,11,Clear,306.71,1348.57
+W1497,P167,Drywall,323,2,11,Clear,176.69,671.2
+W1498,P167,Floor tiling,812,1,7,Clear,663.28,875.39
+W1499,P167,Floor tiling,471,4,8,Occupied,556.31,617.97
+W1500,P167,Floor tiling,227,2,2,Restricted,201.64,238.63
+W1501,P167,Firestopping,524,4,7,Clear,195.59,229.24
+W1502,P167,Firestopping,366,3,6,Occupied,168.97,171.02
+W1503,P167,Firestopping,645,3,5,Restricted,300.27,264.68
+W1504,P168,Drywall,115,5,5,Restricted,92.57,269.41
+W1505,P168,Drywall,824,5,6,Occupied,715.97,1954.7
+W1506,P168,Drywall,123,4,5,Restricted,100.6,274.35
+W1507,P168,Floor tiling,123,3,11,Restricted,99.53,140.75
+W1508,P168,Floor tiling,786,3,6,Clear,534.98,926.59
+W1509,P168,Floor tiling,547,3,3,Clear,428.33,588.38
+W1510,P168,Firestopping,293,5,4,Occupied,170.47,142.76
+W1511,P168,Firestopping,333,2,9,Occupied,127.91,152.37
+W1512,P168,Firestopping,456,4,2,Occupied,245.61,219.68
+W1513,P169,Drywall,180,3,4,Clear,112.57,383.03
+W1514,P169,Drywall,144,3,2,Restricted,104.9,322.96
+W1515,P169,Drywall,547,2,8,Clear,268.91,1160.74
+W1516,P169,Floor tiling,655,1,7,Restricted,460.35,746.13
+W1517,P169,Floor tiling,699,1,1,Clear,600.92,788.4
+W1518,P169,Floor tiling,465,4,12,Clear,369.55,571.95
+W1519,P169,Firestopping,209,3,1,Restricted,100.44,95.8
+W1520,P169,Firestopping,655,3,7,Occupied,315.15,279.64
+W1521,P169,Firestopping,167,1,11,Restricted,49.43,67.91
+W1522,P170,Drywall,375,4,4,Clear,261.74,800.02
+W1523,P170,Drywall,228,2,2,Restricted,156.6,496.79
+W1524,P170,Drywall,520,3,4,Clear,353.08,1310.82
+W1525,P170,Floor tiling,562,2,2,Restricted,590.17,671.53
+W1526,P170,Floor tiling,238,3,9,Restricted,245.3,303.77
+W1527,P170,Floor tiling,689,5,11,Clear,716.52,755.03
+W1528,P170,Firestopping,453,3,1,Occupied,246.75,196.05
+W1529,P170,Firestopping,84,2,12,Restricted,34.09,35.02
+W1530,P170,Firestopping,838,4,9,Restricted,385.52,377.79
+W1531,P171,Drywall,618,1,9,Clear,259.85,1227.07
+W1532,P171,Drywall,619,3,11,Restricted,308.39,1532.57
+W1533,P171,Drywall,242,4,11,Occupied,212.26,536.79
+W1534,P171,Floor tiling,365,4,7,Restricted,371.44,435.56
+W1535,P171,Floor tiling,133,3,3,Restricted,115.5,147.62
+W1536,P171,Floor tiling,321,5,11,Occupied,323.03,387.79
+W1537,P171,Firestopping,636,5,4,Clear,264.35,319.28
+W1538,P171,Firestopping,574,2,4,Restricted,226.69,248.08
+W1539,P171,Firestopping,579,2,11,Clear,169.15,222.18
+W1540,P172,Drywall,229,3,9,Occupied,119.32,560.55
+W1541,P172,Drywall,472,5,12,Occupied,323.4,1175.34
+W1542,P172,Drywall,243,1,9,Restricted,123.72,529.59
+W1543,P172,Floor tiling,47,1,10,Clear,25.86,50.3
+W1544,P172,Floor tiling,50,3,8,Occupied,39.83,62.6
+W1545,P172,Floor tiling,316,2,1,Occupied,302.28,379.37
+W1546,P172,Firestopping,772,2,2,Restricted,315.93,326.26
+W1547,P172,Firestopping,50,3,3,Clear,15.45,23.02
+W1548,P172,Firestopping,288,4,10,Clear,110.96,129.38
+W1549,P173,Drywall,139,1,7,Occupied,80.73,283.02
+W1550,P173,Drywall,642,1,12,Occupied,358.17,1391.19
+W1551,P173,Drywall,460,5,1,Clear,289.9,1133.68
+W1552,P173,Floor tiling,493,2,11,Restricted,324.8,533.99
+W1553,P173,Floor tiling,234,5,2,Clear,192.27,289.37
+W1554,P173,Floor tiling,348,3,11,Restricted,282.42,416.98
+W1555,P173,Firestopping,226,1,2,Restricted,84.27,98.97
+W1556,P173,Firestopping,805,4,7,Occupied,350.32,367.55
+W1557,P173,Firestopping,446,2,9,Clear,132.6,176.25
+W1558,P174,Drywall,224,4,3,Restricted,166.25,517.08
+W1559,P174,Drywall,51,5,5,Occupied,38.34,131.28
+W1560,P174,Drywall,234,1,5,Restricted,117.45,501.09
+W1561,P174,Floor tiling,65,5,11,Occupied,76.02,79.25
+W1562,P174,Floor tiling,643,4,5,Restricted,582.42,791.56
+W1563,P174,Floor tiling,767,2,5,Clear,537.74,820.15
+W1564,P174,Firestopping,726,1,12,Clear,197.77,306.42
+W1565,P174,Firestopping,103,1,8,Occupied,42.06,45.39
+W1566,P174,Firestopping,286,1,6,Occupied,101.65,122.83
+W1567,P175,Drywall,130,4,2,Clear,110.04,317.3
+W1568,P175,Drywall,374,1,4,Restricted,236.49,801.4
+W1569,P175,Drywall,695,1,6,Restricted,426.78,1465.72
+W1570,P175,Floor tiling,50,3,7,Restricted,54.63,56.14
+W1571,P175,Floor tiling,203,4,1,Restricted,237.74,254.98
+W1572,P175,Floor tiling,754,3,4,Restricted,887.37,885.08
+W1573,P175,Firestopping,138,1,5,Restricted,47.68,53.22
+W1574,P175,Firestopping,59,4,5,Occupied,28.3,26.5
+W1575,P175,Firestopping,549,2,1,Occupied,266.34,237.51
+W1576,P176,Drywall,550,4,7,Restricted,497.09,1267.17
+W1577,P176,Drywall,148,3,10,Occupied,136.52,335.97
+W1578,P176,Drywall,379,2,9,Occupied,299.36,783.56
+W1579,P176,Floor tiling,798,2,9,Occupied,917.67,1005.86
+W1580,P176,Floor tiling,101,1,11,Occupied,135.5,116.3
+W1581,P176,Floor tiling,558,3,6,Restricted,571.81,637.46
+W1582,P176,Firestopping,316,3,12,Occupied,155.39,137.82
+W1583,P176,Firestopping,516,4,2,Occupied,279.34,232.61
+W1584,P176,Firestopping,480,2,4,Restricted,230.31,207.26
+W1585,P177,Drywall,492,3,6,Occupied,370.7,1195.9
+W1586,P177,Drywall,87,2,6,Clear,53.39,167.4
+W1587,P177,Drywall,266,3,9,Restricted,195.39,643.18
+W1588,P177,Floor tiling,491,3,12,Clear,353.97,516.03
+W1589,P177,Floor tiling,139,3,3,Restricted,115.37,162.71
+W1590,P177,Floor tiling,471,1,2,Restricted,383.04,508.89
+W1591,P177,Firestopping,734,1,8,Restricted,193.6,293.22
+W1592,P177,Firestopping,720,3,8,Restricted,291.82,313.62
+W1593,P177,Firestopping,404,2,6,Clear,147.08,166.21
+W1594,P178,Drywall,243,2,2,Occupied,135.08,560.55
+W1595,P178,Drywall,482,3,10,Occupied,336.95,1175.32
+W1596,P178,Drywall,536,5,2,Clear,317.64,1250.58
+W1597,P178,Floor tiling,359,2,4,Restricted,256.47,390.22
+W1598,P178,Floor tiling,658,1,12,Clear,333.17,643.95
+W1599,P178,Floor tiling,110,3,10,Restricted,87.82,125.97
+W1600,P178,Firestopping,394,2,1,Occupied,167.96,179.8
+W1601,P178,Firestopping,723,1,5,Occupied,266.85,315.43
+W1602,P178,Firestopping,767,2,12,Clear,260.8,310.27
+W1603,P179,Drywall,589,5,8,Clear,458.13,1409.88
+W1604,P179,Drywall,714,2,5,Clear,403.92,1577.08
+W1605,P179,Drywall,322,5,12,Clear,216.7,761.81
+W1606,P179,Floor tiling,458,1,7,Clear,287.2,480.43
+W1607,P179,Floor tiling,327,1,5,Restricted,279.43,355.24
+W1608,P179,Floor tiling,540,1,7,Clear,355.68,564.42
+W1609,P179,Firestopping,407,2,11,Restricted,197.14,177.12
+W1610,P179,Firestopping,343,4,7,Clear,146.24,148.14
+W1611,P179,Firestopping,552,5,3,Clear,258.08,254.37
+W1612,P180,Drywall,279,3,11,Restricted,161.91,619.52
+W1613,P180,Drywall,658,3,2,Occupied,500.25,1560.53
+W1614,P180,Drywall,656,1,8,Clear,258.26,1331.35
+W1615,P180,Floor tiling,629,3,5,Clear,485.95,666.31
+W1616,P180,Floor tiling,140,1,1,Occupied,122.52,150.05
+W1617,P180,Floor tiling,299,3,6,Clear,260.11,324.85
+W1618,P180,Firestopping,636,1,8,Occupied,191.11,297.97
+W1619,P180,Firestopping,648,3,7,Restricted,243.86,274.83
+W1620,P180,Firestopping,259,3,11,Clear,93.27,109.85
