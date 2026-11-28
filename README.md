@@ -2,6 +2,22 @@
 
 A Streamlit prototype for estimating installation labour and primary material quantities for drywall, floor tiling and firestopping packages.
 
+## Demo
+
+[Watch or download the MP4 walkthrough](docs/media/walkthrough.mp4?raw=true). The captioned walkthrough uses captures of the running app to show a trade change, a scope update, and the evaluation and historical data tabs.
+
+### Package estimate
+
+![Package inputs, predicted labour hours and material quantity, and planning ranges](docs/media/estimate.jpg)
+
+### Model evaluation
+
+![Held-out MAE, WAPE, and an actual-versus-predicted chart](docs/media/model-evaluation.jpg)
+
+### Project data
+
+![Training, calibration, and evaluation periods and the historical work-packages table](docs/media/project-data.jpg)
+
 ## Run locally
 
 Use Python 3.11 or 3.12. Run these commands from this folder.
